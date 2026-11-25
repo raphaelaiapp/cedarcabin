@@ -1,0 +1,252 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Cedar Cabin" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img [ref=e5]
+        - text: Cedar Cabin
+      - navigation "Main" [ref=e8]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - link "Business" [ref=e10] [cursor=pointer]:
+          - /url: /business/
+        - link "Creative" [ref=e11] [cursor=pointer]:
+          - /url: /creative/
+        - link "People" [ref=e12] [cursor=pointer]:
+          - /url: /people/
+        - link "Fantasy & Gaming" [ref=e13] [cursor=pointer]:
+          - /url: /fantasy-gaming/
+        - link "About" [ref=e14] [cursor=pointer]:
+          - /url: /about-us/
+  - main [ref=e15]:
+    - generic [ref=e16]:
+      - paragraph [ref=e17]:
+        - link "Home" [ref=e18] [cursor=pointer]:
+          - /url: /
+        - text: /
+        - link "Business" [ref=e19] [cursor=pointer]:
+          - /url: /business/
+        - text: / Depop Shop Name Generator
+      - heading "💼 Depop Shop Name Generator" [level=1] [ref=e20]
+    - generic [ref=e22]:
+      - generic [ref=e23]: "Describe your depop shop:"
+      - generic [ref=e24]: "Example: A family-run bakery expanding into wholesale, known for sourdough and seasonal tarts"
+      - 'textbox "Example: A family-run bakery expanding into wholesale, known for sourdough and seasonal tarts" [ref=e25]'
+      - radiogroup "Style" [ref=e26]:
+        - button "💼 Signpainter" [ref=e27] [cursor=pointer]:
+          - generic [ref=e28]: 💼
+          - text: Signpainter
+        - button "📈 Handshake" [ref=e29] [cursor=pointer]:
+          - generic [ref=e30]: 📈
+          - text: Handshake
+        - button "🧾 Quarterly" [ref=e31] [cursor=pointer]:
+          - generic [ref=e32]: 🧾
+          - text: Quarterly
+        - button "🗂️ Storefront" [ref=e33] [cursor=pointer]:
+          - generic [ref=e34]: 🗂️
+          - text: Storefront
+      - button "Generate Depop Shop Names" [ref=e35] [cursor=pointer]
+    - article [ref=e36]:
+      - paragraph [ref=e37]:
+        - text: "When Ben Cohen and Jerry Greenfield named their ice cream company after two ordinary first names, they proved a point that still holds: a name that sounds like a person outperforms a name that sounds like a press release. The same instinct applies whether you are naming a depop shop or a whole portfolio of them. The tool below follows that instinct: four deliberate styles, one short description from you, and 5 names per click that arrive as plain text you can paste anywhere. Two shelves worth browsing while you think:"
+        - link "Needlepoint Business Name Generator" [ref=e38] [cursor=pointer]:
+          - /url: /needlepoint-business-name-generator/
+        - text: and
+        - link "Ice Cream Shop Name Generator" [ref=e39] [cursor=pointer]:
+          - /url: /ice-cream-shop-name-generator/
+        - text: .
+      - heading "How the depop shop name engine works" [level=2] [ref=e40]
+      - paragraph [ref=e41]: "You pick one of four styles, optionally add a sentence describing what the depop shop is for, and press generate. The request goes to a language model with a category-tuned brief: brandable, pronounceable, legally plausible. What comes back is five lines, each formatted as Name (Specialty), so you get the name and a hint of what it implies in one read."
+      - paragraph [ref=e42]:
+        - text: "The description box matters more than it looks. One concrete sentence — say, a family-run bakery expanding into wholesale, known for sourdough and seasonal tarts — steers every style at once. Skip it and the generator falls back to the broad middle of the depop shop space, which is fine for browsing and rarely what you ship. While the list loads, it is worth opening a second shelf for contrast:"
+        - link "Quiet Luxury Brand Name Generator" [ref=e43] [cursor=pointer]:
+          - /url: /quiet-luxury-brand-name-generator/
+        - text: takes a very different angle on naming.
+      - heading "The four styles, and what each one does" [level=2] [ref=e44]
+      - paragraph [ref=e45]:
+        - text: Each style is a different assumption about what a depop shop can sound like.
+        - strong [ref=e46]: Signpainter 💼
+        - text: "keeps both feet on the ground: plain roots, believable weight, the kind of name that needs no explanation in a sentence."
+        - strong [ref=e47]: Handshake 📈
+        - text: pushes brighter and more idealised — polished sounds, aspirational ring, the register of launch pages and dedications.
+        - strong [ref=e48]: Quarterly 🧾
+        - text: ages everything a few decades or a few centuries, giving you names that sound like they already have a history. And
+        - strong [ref=e49]: Storefront 🗂️
+        - text: walks around the obvious answer on purpose, which is where the keepers hide when every direct attempt sounds stale. None of the four is the "correct" one; the right question is which assumption your project can carry.
+      - heading "A sample list worth scrolling through" [level=2] [ref=e50]
+      - paragraph [ref=e51]: "Here are ten examples in the style this page ships with, so you can judge the register before spending a click: these are the shapes and lengths the generator tends toward for a depop shop."
+      - list [ref=e52]:
+        - listitem [ref=e53]: Braxton & Co.
+        - listitem [ref=e54]: Halstead House
+        - listitem [ref=e55]: Lumen Union
+        - listitem [ref=e56]: Cornerstone Supply
+        - listitem [ref=e57]: Bellwether Group
+        - listitem [ref=e58]: Atlas Trading
+        - listitem [ref=e59]: Meridian Collective
+        - listitem [ref=e60]: Granite Works
+        - listitem [ref=e61]: Meridian & Co.
+        - listitem [ref=e62]: Granite House
+      - paragraph [ref=e63]:
+        - text: "Notice what the list does and does not do: consistent length bands, no template suffixes, and enough variety that picking one does not feel like picking its siblings. If you want the same breadth in an adjacent space,"
+        - link "Podcast Network Name Generator" [ref=e64] [cursor=pointer]:
+          - /url: /podcast-network-name-generator/
+        - text: and
+        - link "Gamertag Gamer Name Generator" [ref=e65] [cursor=pointer]:
+          - /url: /gamertag-gamer-name-generator/
+        - text: are the closest shelves.
+      - heading "Choosing a style for your depop shop" [level=2] [ref=e66]
+      - table [ref=e67]:
+        - rowgroup [ref=e68]:
+          - row "Style Vibe Best for" [ref=e69]:
+            - columnheader "Style" [ref=e70]
+            - columnheader "Vibe" [ref=e71]
+            - columnheader "Best for" [ref=e72]
+        - rowgroup [ref=e73]:
+          - row "💼 Signpainter Plain, believable names that hold up in the real world. everyday, practical use" [ref=e74]:
+            - cell "💼 Signpainter" [ref=e75]
+            - cell "Plain, believable names that hold up in the real world." [ref=e76]
+            - cell "everyday, practical use" [ref=e77]
+          - row "📈 Handshake Brighter, more idealised names with a polished ring. launches, brands, first impressions" [ref=e78]:
+            - cell "📈 Handshake" [ref=e79]
+            - cell "Brighter, more idealised names with a polished ring." [ref=e80]
+            - cell "launches, brands, first impressions" [ref=e81]
+          - row "🧾 Quarterly Older, lived-in names that sound like they have history. lore, history, heritage tone" [ref=e82]:
+            - cell "🧾 Quarterly" [ref=e83]
+            - cell "Older, lived-in names that sound like they have history." [ref=e84]
+            - cell "lore, history, heritage tone" [ref=e85]
+          - row "🗂️ Storefront Sideways, unexpected names that take a second look. art projects, handles, standing out" [ref=e86]:
+            - cell "🗂️ Storefront" [ref=e87]
+            - cell "Sideways, unexpected names that take a second look." [ref=e88]
+            - cell "art projects, handles, standing out" [ref=e89]
+      - paragraph [ref=e90]:
+        - text: "In practice, most people run two styles and merge. The grounded-versus-oblique pairing is the workhorse combination: one gives you names you can defend, the other gives you names you remember. If the result still feels generic, the fastest fix is a sharper description rather than a different style — specificity steers harder than style does. Depop Shop naming rewards that kind of second pass, and so does"
+        - link "Coptic Name Generator" [ref=e91] [cursor=pointer]:
+          - /url: /coptic-name-generator/
+        - text: ", which is built around the same four-style frame."
+      - heading "Turning a result into a real name" [level=2] [ref=e92]
+      - paragraph [ref=e93]: "Treat every list as a shortlist, not a verdict. Read the five lines aloud, delete the two that are merely fine, and let the remaining three sit for a day — the one that survives the morning read is usually the one. Say it in a sentence: \"we went with ___ because…\". If that sentence comes out natural, you have your depop shop name."
+      - paragraph [ref=e94]:
+        - text: "When a run comes back flat, change one variable at a time: sharpen the description first, then switch style, then regenerate. Three flat runs in a row usually means the description is still doing the generator's job for it. For a change of scenery without losing the method,"
+        - link "Moroccan Name Generator" [ref=e95] [cursor=pointer]:
+          - /url: /moroccan-name-generator/
+        - text: is a good next stop.
+      - paragraph [ref=e96]: Watch the suffix trap. Adding -ly, -ify, or -hub to a generic word felt fresh in 2014 and now reads as template. The styles below deliberately mix one or two constructed roots with plainer material, so the list does not collapse into that one register.
+      - paragraph [ref=e97]: If you plan to expand beyond the original offer, leave yourself room in the name. A name bolted to one product becomes a cage; a name built on the underlying idea becomes a platform.
+      - paragraph [ref=e98]: Names in this space live or die on how they sound secondhand. A customer recommending you to a friend is the real register your name will be read in, so say each candidate out loud before you commit to it. If it needs spelling twice, it will cost you referrals.
+      - paragraph [ref=e99]: A quiet advantage of generated lists is volume with variety. Where a brainstorm gives you five names that all sound like the same afternoon, a structured run across four styles gives you names from four different assumptions about what a depop shop can sound like.
+      - paragraph [ref=e100]: "Check the shortlist against the boring infrastructure before falling in love: the matching domain or handle, how it abbreviates, what it looks like in lowercase in an email address. None of these should veto a great name, but two of them together should make you pause."
+      - paragraph [ref=e101]: "It helps to separate the name from the tagline early. A depop shop name has one job: to be remembered and looked up. Everything else — positioning, voice, promise — belongs in the sentence after it, not inside it."
+      - paragraph [ref=e102]: "One more angle worth knowing before you commit: a depop shop name earns its keep in the first five seconds of someone else reading it. If the name needs a follow-up sentence to explain itself, treat that as data, not failure — either sharpen the name or keep the sentence and move on."
+      - paragraph [ref=e103]:
+        - strong [ref=e104]: A few questions people ask before naming a venture
+      - generic [ref=e105]:
+        - generic [ref=e106]:
+          - paragraph [ref=e107]:
+            - strong [ref=e108]: How does the depop shop generator come up with names?
+          - paragraph [ref=e109]: It sends your style choice and optional description to a language model with a brief tuned to this category, then formats the reply as plain lines. The model handles novelty; the brief keeps register and format consistent.
+        - generic [ref=e110]:
+          - paragraph [ref=e111]:
+            - strong [ref=e112]: Are the generated names free to use?
+          - paragraph [ref=e113]: The suggestions themselves are yours to use — they are generated fresh and not copied from a fixed list. What we cannot check for you is trademark or availability, so run the shortlist through a proper search before commercial use.
+        - generic [ref=e114]:
+          - paragraph [ref=e115]:
+            - strong [ref=e116]: Why do I get exactly five names per run?
+          - paragraph [ref=e117]: Five is enough to compare register and length without drowning you in near-duplicates. If none of the five lands, change the description or style and rerun — two or three short runs beat one long dump.
+        - generic [ref=e118]:
+          - paragraph [ref=e119]:
+            - strong [ref=e120]: What is the difference between Signpainter and Storefront?
+          - paragraph [ref=e121]: Signpainter stays practical and believable; Storefront deliberately takes the sideways route. Running both and merging is the most common workflow on this site.
+        - generic [ref=e122]:
+          - paragraph [ref=e123]:
+            - strong [ref=e124]: Can I use the names for a published work or business?
+          - paragraph [ref=e125]: "Yes, with the usual caveats: check that the specific name does not collide with an existing trademark or well-known property in your market. The generator gives you raw material, not cleared assets."
+      - paragraph [ref=e127]:
+        - strong [ref=e128]: "Disclaimer:"
+        - text: This generator produces fictional, algorithm-assisted suggestions for creative and planning use. Generated names are not verified for trademark availability, cultural claims, or fitness for any specific purpose, and no expert review is implied. Check trademarks, domains, and local rules yourself before adopting any name commercially.
+      - generic [ref=e129]:
+        - img "Portrait of Ruth Abbott" [ref=e130]
+        - generic [ref=e131]:
+          - text: Ruth AbbottEditor · 2 categories
+          - paragraph [ref=e132]:
+            - text: Reviewed by Ruth, who keeps the Business and People shelves.
+            - link "Author page" [ref=e133] [cursor=pointer]:
+              - /url: /author/ruth-abbott/
+    - generic [ref=e134]:
+      - heading "Related generators" [level=2] [ref=e135]
+      - generic [ref=e136]:
+        - link "Business Tutoring Business Name Generator Run Tutoring Business Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad." [ref=e137] [cursor=pointer]:
+          - /url: /tutoring-business-name-generator/
+          - generic [ref=e138]: Business
+          - heading "Tutoring Business Name Generator" [level=3] [ref=e139]
+          - paragraph [ref=e140]: Run Tutoring Business Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad.
+        - link "Business Podcast Network Name Generator The four styles in Podcast Network Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds." [ref=e141] [cursor=pointer]:
+          - /url: /podcast-network-name-generator/
+          - generic [ref=e142]: Business
+          - heading "Podcast Network Name Generator" [level=3] [ref=e143]
+          - paragraph [ref=e144]: The four styles in Podcast Network Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds.
+        - link "Business Car Detailing Business Name Generator The four styles in Car Detailing Business Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds." [ref=e145] [cursor=pointer]:
+          - /url: /car-detailing-business-name-generator/
+          - generic [ref=e146]: Business
+          - heading "Car Detailing Business Name Generator" [level=3] [ref=e147]
+          - paragraph [ref=e148]: The four styles in Car Detailing Business Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds.
+        - 'link "Business Nail Salon Name Generator Nail Salon Name Generator is tuned for practicality: short roots, clean syllables, and names that look right on an invoice or a shop sign." [ref=e149] [cursor=pointer]':
+          - /url: /nail-salon-name-generator/
+          - generic [ref=e150]: Business
+          - heading "Nail Salon Name Generator" [level=3] [ref=e151]
+          - paragraph [ref=e152]: "Nail Salon Name Generator is tuned for practicality: short roots, clean syllables, and names that look right on an invoice or a shop sign."
+  - contentinfo [ref=e153]:
+    - generic [ref=e154]:
+      - generic [ref=e155]:
+        - heading "Explore" [level=3] [ref=e156]
+        - list [ref=e157]:
+          - listitem [ref=e158]:
+            - link "Business" [ref=e159] [cursor=pointer]:
+              - /url: /business/
+          - listitem [ref=e160]:
+            - link "Creative" [ref=e161] [cursor=pointer]:
+              - /url: /creative/
+          - listitem [ref=e162]:
+            - link "People" [ref=e163] [cursor=pointer]:
+              - /url: /people/
+          - listitem [ref=e164]:
+            - link "Fantasy & Gaming" [ref=e165] [cursor=pointer]:
+              - /url: /fantasy-gaming/
+          - listitem [ref=e166]:
+            - link "The generator directory" [ref=e167] [cursor=pointer]:
+              - /url: /ai-generators/
+      - generic [ref=e168]:
+        - heading "Policies" [level=3] [ref=e169]
+        - list [ref=e170]:
+          - listitem [ref=e171]:
+            - link "Privacy Policy" [ref=e172] [cursor=pointer]:
+              - /url: /privacy-policy/
+          - listitem [ref=e173]:
+            - link "Terms of Service" [ref=e174] [cursor=pointer]:
+              - /url: /terms-of-service/
+          - listitem [ref=e175]:
+            - link "Cookie Policy" [ref=e176] [cursor=pointer]:
+              - /url: /cookie-policy/
+          - listitem [ref=e177]:
+            - link "Disclaimer" [ref=e178] [cursor=pointer]:
+              - /url: /disclaimer/
+          - listitem [ref=e179]:
+            - link "DMCA" [ref=e180] [cursor=pointer]:
+              - /url: /dmca/
+          - listitem [ref=e181]:
+            - link "Accessibility" [ref=e182] [cursor=pointer]:
+              - /url: /accessibility/
+          - listitem [ref=e183]:
+            - link "FAQ" [ref=e184] [cursor=pointer]:
+              - /url: /faq/
+      - generic [ref=e185]:
+        - heading "Editors" [level=3] [ref=e186]
+        - list [ref=e187]:
+          - listitem [ref=e188]:
+            - link "Ruth Abbott" [ref=e189] [cursor=pointer]:
+              - /url: /author/ruth-abbott/
+          - listitem [ref=e190]:
+            - link "Victor Hale" [ref=e191] [cursor=pointer]:
+              - /url: /author/victor-hale/
+      - generic [ref=e192]:
+        - heading "Cedar Cabin" [level=3] [ref=e193]
+        - paragraph [ref=e194]: A small workshop of name generators across four shelves. Names are generated fresh and free; the cabin keeps no accounts. www.cedarcabin.cloud

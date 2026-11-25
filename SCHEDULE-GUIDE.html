@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cedar Cabin · 排期与更新手册（SCHEDULE-GUIDE）</title>
+<style>
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;max-width:860px;margin:0 auto;padding:40px 24px;color:#1d2430;line-height:1.75;background:#f7f8fa}
+h1{font-size:28px;border-bottom:3px solid #0e7490;padding-bottom:10px}
+h2{font-size:20px;margin-top:36px;color:#155e75}
+code,pre{background:#0f172a;color:#e2e8f0;border-radius:6px}
+code{padding:2px 6px}
+pre{padding:14px;overflow-x:auto}
+.box{background:#fff;border-left:4px solid #0e7490;border-radius:8px;padding:14px 18px;margin:16px 0;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.warn{background:#fff7ed;border-left-color:#c2410c}
+table{border-collapse:collapse;width:100%;margin:14px 0;background:#fff}
+th,td{border:1px solid #d5d9e0;padding:8px 12px;font-size:14px;text-align:left}
+th{background:#eef1f5}
+</style>
+</head>
+<body>
+<h1>Cedar Cabin · 排期与更新手册</h1>
+
+<h2>1. 排期机制一览</h2>
+<ul>
+<li>排期数据：<code>content/generators.json</code>（每条有 <code>publishAt</code>，UTC，末尾带 Z）。</li>
+<li>构建过滤：<code>npm run build</code> 只生成 <code>publishAt ≤ 当前时刻</code> 的页面；未到期条目不进 sitemap/RSS/首页/分类页/目录页。</li>
+<li>中间件兜底：即使有人直接访问未到期 URL，Cloudflare Function 返回 404 + <code>noindex, nofollow</code> + <code>no-store</code>。</li>
+<li>当前节奏：每天 2 条、UTC 02:00 放出，排期到 2027-01-29（首批 88 条已上线）。</li>
+</ul>
+
+<h2>2. 每天自动放出靠什么</h2>
+<p>GitHub Action <code>.github/workflows/scheduled-publish.yml</code>：</p>
+<ul>
+<li>每天 UTC 03:17（北京时间 11:17）运行：检查过去 36 小时内是否有到期条目 → 有才 POST <code>secrets.DEPLOY_HOOK_URL</code>（Cloudflare Pages 的 Deploy Hook）→ Pages 重新构建，到期页面自动上线。</li>
+<li>没有到期条目就不触发构建，省构建额度。</li>
+<li>在 GitHub Actions 页面点 <strong>Run workflow</strong>（workflow_dispatch）可以无条件手动触发。</li>
+</ul>
+<div class="box"><strong>Deploy Hook 的创建：</strong>Pages 项目 → Settings → Deploy hooks → Create hook（名字随意，分支选 Production）。把得到的 URL 配到 GitHub 仓库 <strong>Actions Secrets</strong> 里，名字必须是 <code>DEPLOY_HOOK_URL</code>。</div>
+<div class="box warn"><strong>Actions Secrets 空列表是正常的：</strong>如果 GitHub 仓库的 Actions secrets 页面看起来是空的（或只显示 DEPLOY_HOOK_URL 而没有 Pages 的 OPENROUTER_API_KEY），这是对的——两个系统的变量互不相通。Pages 的加密变量只存在于 Cloudflare；Actions 的 Secret 只给 workflow 用。缺 <code>DEPLOY_HOOK_URL</code> 时该 workflow 会 <code>exit 1</code> 报错，这是故意的，方便发现。</div>
+
+<h2>3. 日常更新内容/代码</h2>
+<pre>改代码或内容 → git commit → git push（或 GitHub Desktop）
+→ Pages 自动构建 → 线上更新</pre>
+<ul>
+<li>改了 Cloudflare 环境变量：保存后去 Deployments 点 <strong>Retry deployment</strong>。</li>
+<li>改 CSS/JS：assetVersion 会自动变化（内容 hash），缓存自动失效，无需手动清缓存。</li>
+<li>改完想本地验证：本地构建 <code>BUILD_TIME=2027-02-01T00:00:00Z npm run build</code> 可模拟全量上线状态。</li>
+</ul>
+
+<h2>4. 调整排期（plan-schedule.mjs）</h2>
+<pre># 排在现有排期最后一天的下一天（默认，最常用）
+npm run schedule
+
+# 指定起点
+npm run schedule -- --start 2027-02-01
+
+# 把前 N 条强制抬到已上线（--force 必须配 --live）
+npm run schedule -- --force --live 120</pre>
+<ul>
+<li>每次运行会自动写备份 <code>content/generators.backup.json</code>，出错可整文件还原。</li>
+<li><code>--start</code> 写今天或过去日期会有 warning（条目会立即上线），确认无误再继续。</li>
+<li>改完记得 commit + push，否则线上排期不变。</li>
+</ul>
+
+<h2>5. 60 天无活动风险</h2>
+<div class="box warn">GitHub Actions 的 schedule cron 在仓库 <strong>60 天无提交活动</strong> 后自动停用。本站排期到 2027-01-29，排期长于 60 天的部分依赖「期间至少有过一次 push」来保持 Actions 活跃。最省心的做法：每 1–2 个月哪怕顺手改一下 README 再 push 一次，或在 Actions 页面手动 Run workflow 一次并留下一个小 commit。若 Actions 被停用，去 Actions 页面点 Enable 重新激活即可，workflow 文件无需改动。</div>
+
+<h2>6. 验证排期真的在跑</h2>
+<table>
+<tr><th>验证点</th><th>做法</th><th>期望</th></tr>
+<tr><td>到期页面出现</td><td>到期次日开对应工具页</td><td>200 且进 sitemap</td></tr>
+<tr><td>未到期页面被拦</td><td>直接开未来 slug</td><td>404 + noindex + no-store</td></tr>
+<tr><td>线上审计</td><td><code>node scripts/online-audit.mjs https://www.cedarcabin.cloud</code></td><td>06 项 PASS；全部上线后显示「无未到期样本」</td></tr>
+<tr><td>排期报表</td><td><code>content/release-calendar.csv</code></td><td>报表用途，勿当输入改</td></tr>
+</table>
+
+<h2>7. 退役某个工具（可选操作）</h2>
+<p>把 <code>functions/schedule.js</code>（由 build 生成，改 <code>content/generators.json</code> 后重跑 build）里对应条目的 <code>retired</code> 改为 true 的做法是：在该条目上打删除标记并重建。退役后中间件对该 slug 返回 <strong>410</strong> + noindex + no-store，SEO 上比 404 更友好。当前没有任何退役条目。</p>
+</body>
+</html>

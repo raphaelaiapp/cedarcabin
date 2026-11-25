@@ -1,0 +1,145 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Cedar Cabin" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img [ref=e5]
+        - text: Cedar Cabin
+      - navigation "Main" [ref=e8]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - link "Business" [ref=e10] [cursor=pointer]:
+          - /url: /business/
+        - link "Creative" [ref=e11] [cursor=pointer]:
+          - /url: /creative/
+        - link "People" [ref=e12] [cursor=pointer]:
+          - /url: /people/
+        - link "Fantasy & Gaming" [ref=e13] [cursor=pointer]:
+          - /url: /fantasy-gaming/
+        - link "About" [ref=e14] [cursor=pointer]:
+          - /url: /about-us/
+  - main [ref=e15]:
+    - complementary "On this page" [ref=e16]:
+      - generic [ref=e17]: On this page
+      - link "What Cedar Cabin is" [ref=e18] [cursor=pointer]:
+        - /url: "#what"
+      - link "Why the cabin metaphor" [ref=e19] [cursor=pointer]:
+        - /url: "#cabin"
+      - link "How the generators work" [ref=e20] [cursor=pointer]:
+        - /url: "#how"
+      - link "The four shelves" [ref=e21] [cursor=pointer]:
+        - /url: "#shelves"
+      - link "Meet Our Team" [ref=e22] [cursor=pointer]:
+        - /url: "#team"
+      - link "How we edit" [ref=e23] [cursor=pointer]:
+        - /url: "#edit"
+      - link "What we will not do" [ref=e24] [cursor=pointer]:
+        - /url: "#not"
+      - link "Contact" [ref=e25] [cursor=pointer]:
+        - /url: "#contact"
+    - generic [ref=e26]:
+      - heading "About Us" [level=1] [ref=e27]
+      - paragraph [ref=e28]: Who keeps Cedar Cabin, and why it exists.
+      - paragraph [ref=e29]:
+        - text: "Last updated:"
+        - time [ref=e30]: November 19, 2026
+      - heading "What Cedar Cabin is" [level=2] [ref=e31]
+      - paragraph [ref=e32]: "Cedar Cabin is a small collection of name generators organized into four shelves: Business, Creative, People, and Fantasy & Gaming. Each generator works the same way — you choose a style, optionally add a sentence of context, and receive a short list of plain-text names you can copy anywhere. The site is deliberately narrow: one job, done consistently, across a wide range of naming situations."
+      - paragraph [ref=e33]: The tools are assisted by language models, but the structure around them is hand-built. Category briefs, style definitions, and the editing rules for each shelf are written by people, and every generator page is checked against those rules before it goes live.
+      - heading "Why the cabin metaphor" [level=2] [ref=e34]
+      - paragraph [ref=e35]: "A workshop wall holds tools sorted by the job they do, and the wall itself does not pretend to be anything else. That is the tone this site aims for: practical, a little warm, and free of grand claims. Naming is mostly a craft problem — you gather candidates, test them out loud, and keep the one that survives — and the site is built around that loop rather than around a mystery."
+      - paragraph [ref=e36]: "The shelves stay separate on purpose. A name that works for a fantasy clan rarely works for a bookkeeping firm, and the editorial split reflects that: two keepers, two shelves each, no exceptions."
+      - heading "How the generators work" [level=2] [ref=e37]
+      - paragraph [ref=e38]: "Each request sends your chosen style and an optional description to a language model with a category-tuned brief. The brief controls register, format, and output shape: plain text, one name per line, each with a short specialty note in parentheses. Nothing is stored between sessions, and the generated suggestions are yours to use."
+      - paragraph [ref=e39]: When the AI service is unavailable, the tool falls back to a small built-in list for that generator so the page still demonstrates its output format. The fallback is labeled in the results so it is never mistaken for model output.
+      - heading "What the four styles control" [level=3] [ref=e40]
+      - heading "What the description box does" [level=3] [ref=e41]
+      - heading "The four shelves" [level=2] [ref=e42]
+      - paragraph [ref=e43]: Business generators favor names that survive leases, invoices, and word-of-mouth. Creative generators lean into rhythm and texture for projects, channels, and works of art. People generators keep personal names believable and respectful across cultures and eras. Fantasy & Gaming generators aim for lore weight that is still pronounceable at a table.
+      - heading "Meet Our Team" [level=2] [ref=e44]
+      - paragraph [ref=e45]: Two editors keep the cabin, each responsible for exactly two shelves.
+      - heading "Ruth Abbott" [level=3] [ref=e46]
+      - paragraph [ref=e47]:
+        - link "Ruth Abbott" [ref=e48] [cursor=pointer]:
+          - /url: /author/ruth-abbott/
+        - text: keeps the Business and People shelves. She reads every list before it goes live, checks register and pronunciation, and writes the practical notes on each tool page. Her author page lists every generator she is responsible for.
+      - heading "Victor Hale" [level=3] [ref=e49]
+      - paragraph [ref=e50]:
+        - link "Victor Hale" [ref=e51] [cursor=pointer]:
+          - /url: /author/victor-hale/
+        - text: keeps the Creative and Fantasy & Gaming shelves. He stress-tests genre conventions, trims parody drift, and keeps each list sounding like it came from one world. His author page is the complete index of his two shelves.
+      - heading "How we edit" [level=2] [ref=e52]
+      - paragraph [ref=e53]: "Every generator page follows the same structure: the tool up top, then a full article covering how it works, what the four styles do, a sample list, a comparison, and practical closing advice. Descriptions on cards and lists are written per generator, not recycled. Internal links point only to pages that are live at the time of publishing, so nothing on the site dangles."
+      - paragraph [ref=e54]: "Corrections happen in the open: if a page contains an error, the fix is applied to the page itself and the change date on legal pages is updated. We do not keep a public changelog for individual generator pages, but the structure is stable enough that old links keep working."
+      - heading "Structure rules" [level=3] [ref=e55]
+      - heading "Corrections" [level=3] [ref=e56]
+      - heading "What we will not do" [level=2] [ref=e57]
+      - paragraph [ref=e58]: The site does not claim expertise it does not have. Generated names are creative suggestions, not legal clearances, and no page on this site should be read as professional advice of any kind. We do not publish user reviews, endorsements, or credentials, because none of that is real here and pretending otherwise would be worse than a plain disclaimer.
+      - paragraph [ref=e59]: The pace of the site is deliberately unhurried. New generators join the shelves on a rolling calendar rather than in bulk drops, because a smaller batch can be read and checked properly before the next one ships. A visitor who returns weekly will usually find two new tools and occasionally a style refresh on an older one; nothing disappears without a reason, and when something is removed it is recorded rather than silently vanished.
+      - paragraph [ref=e60]: Practical choices shape the reading experience as much as the tools. Pages keep a single column of prose, tables carry real borders instead of hover-only styling, and every internal link points to a page that exists at publishing time. The editors would rather under-promise on a page than fill one with hedging filler; the articles under the tools exist to answer questions, not to pad scroll depth.
+      - paragraph [ref=e61]: The site has no outside investors, no advertising pressure shaping editorial choices, and no data business model to feed. That independence is not a marketing line; it is the reason the shelves can stay split two-and-two and the rules can stay boring. A naming tool that has to justify itself to a growth dashboard will eventually write copy instead of guidance, and that failure mode is worth designing against early.
+      - paragraph [ref=e62]: "One practical note about scope: the cabin adds new generators on a rolling schedule rather than all at once, which is why the directory grows a little most days. The pace is deliberate — smaller batches mean each list can be checked before the next one ships."
+      - paragraph [ref=e63]: "The name itself came from the idea of a place where rough material gets shaped into something usable. Cedar is a wood that resists decay, which felt like the right standard for a naming reference: candidates that hold up after the first flush of novelty wears off."
+      - paragraph [ref=e64]: "A word on how the shelves decide what belongs. A generator earns its place when a real naming need keeps recurring — not when a keyword looks busy. Proposals that span shelves get assigned to the editor whose categories fit best, and if neither fits cleanly, the proposal waits rather than forcing a shelf to stretch. That discipline is why each shelf reads coherent: tools chosen by need, checked by the one person who owns the shelf, and described in words written for that shelf alone rather than recycled across the site."
+      - heading "Contact" [level=2] [ref=e65]
+      - paragraph [ref=e66]:
+        - text: The fastest way to reach the cabin is the
+        - link "contact page" [ref=e67] [cursor=pointer]:
+          - /url: /contact-us/
+        - text: . Corrections, accessibility problems, and generator-specific feedback are all welcome, and the practical response windows are listed there.
+  - contentinfo [ref=e68]:
+    - generic [ref=e69]:
+      - generic [ref=e70]:
+        - heading "Explore" [level=3] [ref=e71]
+        - list [ref=e72]:
+          - listitem [ref=e73]:
+            - link "Business" [ref=e74] [cursor=pointer]:
+              - /url: /business/
+          - listitem [ref=e75]:
+            - link "Creative" [ref=e76] [cursor=pointer]:
+              - /url: /creative/
+          - listitem [ref=e77]:
+            - link "People" [ref=e78] [cursor=pointer]:
+              - /url: /people/
+          - listitem [ref=e79]:
+            - link "Fantasy & Gaming" [ref=e80] [cursor=pointer]:
+              - /url: /fantasy-gaming/
+          - listitem [ref=e81]:
+            - link "The generator directory" [ref=e82] [cursor=pointer]:
+              - /url: /ai-generators/
+      - generic [ref=e83]:
+        - heading "Policies" [level=3] [ref=e84]
+        - list [ref=e85]:
+          - listitem [ref=e86]:
+            - link "Privacy Policy" [ref=e87] [cursor=pointer]:
+              - /url: /privacy-policy/
+          - listitem [ref=e88]:
+            - link "Terms of Service" [ref=e89] [cursor=pointer]:
+              - /url: /terms-of-service/
+          - listitem [ref=e90]:
+            - link "Cookie Policy" [ref=e91] [cursor=pointer]:
+              - /url: /cookie-policy/
+          - listitem [ref=e92]:
+            - link "Disclaimer" [ref=e93] [cursor=pointer]:
+              - /url: /disclaimer/
+          - listitem [ref=e94]:
+            - link "DMCA" [ref=e95] [cursor=pointer]:
+              - /url: /dmca/
+          - listitem [ref=e96]:
+            - link "Accessibility" [ref=e97] [cursor=pointer]:
+              - /url: /accessibility/
+          - listitem [ref=e98]:
+            - link "FAQ" [ref=e99] [cursor=pointer]:
+              - /url: /faq/
+      - generic [ref=e100]:
+        - heading "Editors" [level=3] [ref=e101]
+        - list [ref=e102]:
+          - listitem [ref=e103]:
+            - link "Ruth Abbott" [ref=e104] [cursor=pointer]:
+              - /url: /author/ruth-abbott/
+          - listitem [ref=e105]:
+            - link "Victor Hale" [ref=e106] [cursor=pointer]:
+              - /url: /author/victor-hale/
+      - generic [ref=e107]:
+        - heading "Cedar Cabin" [level=3] [ref=e108]
+        - paragraph [ref=e109]: A small workshop of name generators across four shelves. Names are generated fresh and free; the cabin keeps no accounts. www.cedarcabin.cloud

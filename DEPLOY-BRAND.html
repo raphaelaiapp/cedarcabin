@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cedar Cabin · 首次上线手册（DEPLOY-BRAND）</title>
+<style>
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;max-width:860px;margin:0 auto;padding:40px 24px;color:#1d2430;line-height:1.75;background:#f7f8fa}
+h1{font-size:28px;border-bottom:3px solid #b45309;padding-bottom:10px}
+h2{font-size:20px;margin-top:36px;color:#7a3c00}
+h3{font-size:16px}
+code,pre{background:#0f172a;color:#e2e8f0;border-radius:6px}
+code{padding:2px 6px}
+pre{padding:14px;overflow-x:auto}
+.box{background:#fff;border-left:4px solid #b45309;border-radius:8px;padding:14px 18px;margin:16px 0;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.warn{background:#fff7ed;border-left-color:#c2410c}
+table{border-collapse:collapse;width:100%;margin:14px 0;background:#fff}
+th,td{border:1px solid #d5d9e0;padding:8px 12px;font-size:14px;text-align:left}
+th{background:#eef1f5}
+.step{display:inline-block;width:26px;height:26px;background:#b45309;color:#fff;border-radius:50%;text-align:center;line-height:26px;font-weight:700;margin-right:8px;font-size:14px}
+</style>
+</head>
+<body>
+<h1>Cedar Cabin · 首次上线手册</h1>
+<p>本手册面向零基础站主，覆盖从 GitHub 仓库到 Cloudflare Pages 上线、绑定域名、配置 AI 的完整流程。照着做即可，不需要命令行经验。</p>
+
+<h2>0. 这个项目是什么</h2>
+<ul>
+<li>纯 Node.js 静态站（零 npm 依赖），构建产物在 <code>dist/</code>，Cloudflare Pages 直接托管。</li>
+<li>首批 88 个生成器已上线，其余 130 个按排期每天 2 条自动放出（UTC 02:00），排期表见 <code>content/release-calendar.csv</code>。</li>
+<li>生成结果由 OpenRouter 模型驱动，密钥只放 Cloudflare 加密环境变量，仓库里没有任何密钥。</li>
+</ul>
+
+<h2>1. Pages vs Workers Builds —— 识别红线</h2>
+<div class="box warn"><strong>红线：</strong>本项目是 <strong>Cloudflare Pages</strong> 项目（<code>wrangler.toml</code> 里有 <code>pages_build_output_dir = "dist"</code>）。创建项目时必须选 <strong>Workers &amp; Pages → Pages → Connect to Git</strong>，而不是 Workers 的「Upload」或新建 Worker。如果误建成 Workers 项目，环境变量位置、Functions（<code>functions/api/generate.js</code> 与 <code>_middleware.js</code>）都不会生效——中间件的 404/410 逻辑依赖 Pages Functions 运行时。</div>
+<ul>
+<li>创建入口：Cloudflare Dashboard → Workers &amp; Pages → Create → <strong>Pages</strong> 标签 → Connect to Git → 选本仓库。</li>
+<li>Build command 留空（或 <code>npm run build</code>），Build output directory 填 <code>dist</code>。</li>
+<li>首次部署后，Pages 会自动识别 <code>functions/</code> 目录并部署为 Pages Functions。</li>
+</ul>
+
+<h2>2. 推送代码（触发第一次部署）</h2>
+<p><strong>Push 只是触发器，Cloudflare Pages 才是执行者。</strong>代码推上 GitHub 后 Pages 自动拉取、构建、上线；本地不 push，线上永远不变。</p>
+<div class="box">命令行没有 GitHub HTTPS 凭据时，直接用 <strong>GitHub Desktop</strong>：File → Add Local Repository → 选项目目录 → Commit → Push origin。效果与命令行完全一致。</div>
+
+<h2>3. 配置环境变量（两类，别混淆）</h2>
+<table>
+<tr><th>变量</th><th>类型</th><th>在哪配</th><th>作用</th></tr>
+<tr><td><code>OPENROUTER_API_KEY</code></td><td><strong>加密变量（Secret）</strong></td><td>Pages 项目 → Settings → Environment variables（Production + Preview 都配）</td><td>OpenRouter 密钥，生成结果靠它</td></tr>
+<tr><td><code>OPENROUTER_MODEL</code></td><td>普通变量</td><td>已写在 <code>wrangler.toml</code> 的 <code>[vars]</code>，无需手配</td><td>模型名（z-ai/glm-5.3-flash）</td></tr>
+<tr><td><code>DEPLOY_HOOK_URL</code></td><td>GitHub <strong>Actions Secret</strong></td><td>GitHub 仓库 → Settings → Secrets and variables → Actions → New repository secret</td><td>定时发布触发器（见排期手册）</td></tr>
+</table>
+<div class="box"><strong>改了环境变量 ≠ 生效。</strong>Pages 的新构建才会带上新变量——保存变量后到 Deployments 页点 <strong>Retry deployment</strong>（或随便 push 一次）。</div>
+
+<h3>OpenRouter key 的获取与 503 判读</h3>
+<ol>
+<li>openrouter.ai 注册 → Keys → Create key → 复制 <code>sk-or-...</code>。</li>
+<li>粘贴到上面的加密变量里，保存后 <strong>Retry deployment</strong>。</li>
+<li>判读：打开任一工具页点 Generate——
+<ul>
+<li>出名字 → 一切正常。</li>
+<li>页面短暂等待后展示标注 <em>demo mode</em> 的本地名单 → 说明前端请求收到 503，即服务端认为 <code>OPENROUTER_API_KEY</code> 未配置：回查变量名拼写（必须全大写、无空格）、是否配在对应环境（Production）、是否忘了 Retry deployment。</li>
+<li>提示 "Generation failed" → 是上游/超时错误（非密钥问题），稍后重试。</li>
+</ul></li>
+</ol>
+<p>503 是设计行为：没配 key 时接口明确返回 503，前端自动落到本地 demo 列表，页面永不白屏。</p>
+
+<h2>4. 绑定自定义域名（先 www，后 apex）</h2>
+<p><strong>动手前先截图 DNS Records</strong>（Cloudflare 该域名的 DNS 页），任何改动都能回滚。</p>
+<p>Pages 自定义域最终两行（Custom domains 页面应显示）：</p>
+<pre>www.cedarcabin.cloud
+cedarcabin.cloud</pre>
+<ol>
+<li><span class="step">1</span>Pages 项目 → Custom domains → Set up a custom domain → 输入 <code>www.cedarcabin.cloud</code> → 按提示加 CNAME（指向 Pages 默认域）→ 等待验证与证书签发（一般几分钟）。</li>
+<li><span class="step">2</span>补绑 apex 前禁止加 apex→www 的 301：<strong>先把 <code>cedarcabin.cloud</code> 也加进 Custom domains</strong>，Cloudflare 会提示在 apex 加 CNAME flattening，照做。两行都显示 Active 后再进入下一步。</li>
+<li><span class="step">3</span>域名归一：Cloudflare → 该域名 → Rules → Redirect Rules → Create rule：
+<ul>
+<li>条件 <code>(http.host eq "cedarcabin.cloud")</code></li>
+<li>动作：Static redirect，301，目标 <code>concat("https://www.cedarcabin.cloud", http.request.uri.path)</code>，勾选保留查询串（Preserve query string）</li>
+<li>把这条规则<strong>置顶</strong>。不要用 <code>_redirects</code> 文件做域名跳转（本项目 <code>_redirects</code> 留空即为此故）。</li>
+</ul></li>
+<li><span class="step">4</span>验证归一：访问 <code>http://cedarcabin.cloud/anything?x=1</code>，应一跳到 <code>https://www.cedarcabin.cloud/anything?x=1</code>（只有这一跳）。</li>
+<li><span class="step">5</span>绑完全量遍历 sitemap 确认 200：<code>node scripts/online-audit.mjs https://www.cedarcabin.cloud</code>（需 Node 18+）。输出 01 项应显示 sitemap 全部 URL 200。</li>
+</ol>
+<div class="box"><strong>GSC（Google Search Console）：</strong>用「网域」资源类型（Domain property），DNS TXT 验证，天然覆盖 apex + www。只提交 <code>https://www.cedarcabin.cloud/sitemap.xml</code> 一个 sitemap。</div>
+
+<h2>5. 上线检查清单</h2>
+<table>
+<tr><th>检查</th><th>方法</th><th>期望</th></tr>
+<tr><td>首页可达</td><td>浏览器开 https://www.cedarcabin.cloud/</td><td>深蓝夜色首页、hero、四货架</td></tr>
+<tr><td>生成可用</td><td>任一工具页点 Generate</td><td>5 行结果（配 key 后为真模型输出）</td></tr>
+<tr><td>robots/sitemap</td><td>/robots.txt、/sitemap.xml</td><td>200 且含 Sitemap 行 / 全部 URL</td></tr>
+<tr><td>中间件</td><td>访问一个排期未到的 slug</td><td>404 + X-Robots-Tag: noindex, nofollow</td></tr>
+<tr><td>域名归一</td><td>开 apex 域名</td><td>一跳 301 到 www 且路径保留</td></tr>
+<tr><td>线上审计</td><td><code>node scripts/online-audit.mjs https://www.cedarcabin.cloud</code></td><td>全部 PASS，写 content/online-audit.json</td></tr>
+</table>
+
+<h2>6. 排期条目为什么现在看不到</h2>
+<p>这是设计行为，不是故障：首批 88 条随构建上线，其余条目到 <code>publishAt</code> 后的下一次构建才会生成页面。构建由每日的 GitHub Action 触发（见 SCHEDULE-GUIDE.html）。前台任何页面都不解释这套机制，你不要在客服或站外内容里透露它。</p>
+
+<h2>7. 常见问题速查</h2>
+<table>
+<tr><th>症状</th><th>原因</th><th>处理</th></tr>
+<tr><td>Generate 一直 demo mode</td><td>OPENROUTER_API_KEY 未配/配错环境/未重部署</td><td>检查变量 → Retry deployment</td></tr>
+<tr><td>某工具页 404 但目录里有</td><td>该条排期未到</td><td>等排期；或临时用 <code>BUILD_TIME</code> 全量构建预览</td></tr>
+<tr><td>Functions 404（/api/generate 404）</td><td>项目被建成 Workers 而非 Pages</td><td>重建为 Pages 项目（识别红线）</td></tr>
+<tr><td>部署失败</td><td>看 Pages 的 Build log</td><td>本地跑 <code>npm run build</code> 复现后修</td></tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,242 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Cedar Cabin" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img [ref=e5]
+        - text: Cedar Cabin
+      - navigation "Main" [ref=e8]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - link "Business" [ref=e10] [cursor=pointer]:
+          - /url: /business/
+        - link "Creative" [ref=e11] [cursor=pointer]:
+          - /url: /creative/
+        - link "People" [ref=e12] [cursor=pointer]:
+          - /url: /people/
+        - link "Fantasy & Gaming" [ref=e13] [cursor=pointer]:
+          - /url: /fantasy-gaming/
+        - link "About" [ref=e14] [cursor=pointer]:
+          - /url: /about-us/
+  - main [ref=e15]:
+    - generic [ref=e16]:
+      - generic [ref=e17]: ⚒️ Business
+      - heading "Business name generators" [level=1] [ref=e18]
+      - paragraph [ref=e19]: 22 live generators on this shelf. Groups collapse by first letter; every card carries its own description.
+      - group [ref=e20]:
+        - generic "C 4 tools" [ref=e21] [cursor=pointer]:
+          - text: C
+          - generic [ref=e22]: 4 tools
+        - generic [ref=e23]:
+          - link "💼 Car Detailing Business Name Generator The four styles in Car Detailing Business Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds." [ref=e24] [cursor=pointer]:
+            - /url: /car-detailing-business-name-generator/
+            - generic [ref=e25]: 💼
+            - heading "Car Detailing Business Name Generator" [level=3] [ref=e26]
+            - paragraph [ref=e27]: The four styles in Car Detailing Business Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds.
+          - link "🐝 Car Wash Name Generator Car Wash Name Generator avoids the tired suffix pile-ups and offers names that could pass a trademark squint on the first read." [ref=e28] [cursor=pointer]:
+            - /url: /car-wash-name-generator/
+            - generic [ref=e29]: 🐝
+            - heading "Car Wash Name Generator" [level=3] [ref=e30]
+            - paragraph [ref=e31]: Car Wash Name Generator avoids the tired suffix pile-ups and offers names that could pass a trademark squint on the first read.
+          - link "📡 Church Name Generator When you need a name that works on a business card and a delivery van alike, start with Church Name Generator." [ref=e32] [cursor=pointer]:
+            - /url: /church-name-generator/
+            - generic [ref=e33]: 📡
+            - heading "Church Name Generator" [level=3] [ref=e34]
+            - paragraph [ref=e35]: When you need a name that works on a business card and a delivery van alike, start with Church Name Generator.
+          - link "⚒️ Courier Delivery Service Name Generator Courier Delivery Service Name Generator favours names with room to grow — useful when the venture might outlive its original niche." [ref=e36] [cursor=pointer]:
+            - /url: /courier-delivery-service-name-generator/
+            - generic [ref=e37]: ⚒️
+            - heading "Courier Delivery Service Name Generator" [level=3] [ref=e38]
+            - paragraph [ref=e39]: Courier Delivery Service Name Generator favours names with room to grow — useful when the venture might outlive its original niche.
+      - group [ref=e40]:
+        - generic "D 1 tools" [ref=e41] [cursor=pointer]:
+          - text: D
+          - generic [ref=e42]: 1 tools
+        - link "💼 Depop Shop Name Generator The four styles in Depop Shop Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds." [ref=e44] [cursor=pointer]:
+          - /url: /depop-shop-name-generator/
+          - generic [ref=e45]: 💼
+          - heading "Depop Shop Name Generator" [level=3] [ref=e46]
+          - paragraph [ref=e47]: The four styles in Depop Shop Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds.
+      - group [ref=e48]:
+        - generic "G 2 tools" [ref=e49] [cursor=pointer]:
+          - text: G
+          - generic [ref=e50]: 2 tools
+        - generic [ref=e51]:
+          - link "🌿 Garden Plant Business Name Generator Garden Plant Business Name Generator favours names with room to grow — useful when the venture might outlive its original niche." [ref=e52] [cursor=pointer]:
+            - /url: /garden-plant-business-name-generator/
+            - generic [ref=e53]: 🌿
+            - heading "Garden Plant Business Name Generator" [level=3] [ref=e54]
+            - paragraph [ref=e55]: Garden Plant Business Name Generator favours names with room to grow — useful when the venture might outlive its original niche.
+          - link "💼 Gym Name Generator The four styles in Gym Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds." [ref=e56] [cursor=pointer]:
+            - /url: /gym-name-generator/
+            - generic [ref=e57]: 💼
+            - heading "Gym Name Generator" [level=3] [ref=e58]
+            - paragraph [ref=e59]: The four styles in Gym Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds.
+      - group [ref=e60]:
+        - generic "I 3 tools" [ref=e61] [cursor=pointer]:
+          - text: I
+          - generic [ref=e62]: 3 tools
+        - generic [ref=e63]:
+          - link "📡 Ice Cream Flavor Name Generator Run Ice Cream Flavor Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad." [ref=e64] [cursor=pointer]:
+            - /url: /ice-cream-flavor-name-generator/
+            - generic [ref=e65]: 📡
+            - heading "Ice Cream Flavor Name Generator" [level=3] [ref=e66]
+            - paragraph [ref=e67]: Run Ice Cream Flavor Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad.
+          - link "📡 Ice Cream Shop Name Generator Run Ice Cream Shop Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad." [ref=e68] [cursor=pointer]:
+            - /url: /ice-cream-shop-name-generator/
+            - generic [ref=e69]: 📡
+            - heading "Ice Cream Shop Name Generator" [level=3] [ref=e70]
+            - paragraph [ref=e71]: Run Ice Cream Shop Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad.
+          - link "💼 Ice Name Generator The four styles in Ice Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds." [ref=e72] [cursor=pointer]:
+            - /url: /ice-name-generator/
+            - generic [ref=e73]: 💼
+            - heading "Ice Name Generator" [level=3] [ref=e74]
+            - paragraph [ref=e75]: The four styles in Ice Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds.
+      - group [ref=e76]:
+        - generic "M 1 tools" [ref=e77] [cursor=pointer]:
+          - text: M
+          - generic [ref=e78]: 1 tools
+        - link "🐝 Music School Name Generator Music School Name Generator gives you five names that would survive a lease negotiation — grounded, pronounceable, and free of obvious clichés." [ref=e80] [cursor=pointer]:
+          - /url: /music-school-name-generator/
+          - generic [ref=e81]: 🐝
+          - heading "Music School Name Generator" [level=3] [ref=e82]
+          - paragraph [ref=e83]: Music School Name Generator gives you five names that would survive a lease negotiation — grounded, pronounceable, and free of obvious clichés.
+      - group [ref=e84]:
+        - generic "N 3 tools" [ref=e85] [cursor=pointer]:
+          - text: "N"
+          - generic [ref=e86]: 3 tools
+        - generic [ref=e87]:
+          - 'link "⚒️ Nail Salon Name Generator Nail Salon Name Generator is tuned for practicality: short roots, clean syllables, and names that look right on an invoice or a shop sign." [ref=e88] [cursor=pointer]':
+            - /url: /nail-salon-name-generator/
+            - generic [ref=e89]: ⚒️
+            - heading "Nail Salon Name Generator" [level=3] [ref=e90]
+            - paragraph [ref=e91]: "Nail Salon Name Generator is tuned for practicality: short roots, clean syllables, and names that look right on an invoice or a shop sign."
+          - 'link "⚒️ Needlepoint Business Name Generator Needlepoint Business Name Generator is tuned for practicality: short roots, clean syllables, and names that look right on an invoice or a shop sign." [ref=e92] [cursor=pointer]':
+            - /url: /needlepoint-business-name-generator/
+            - generic [ref=e93]: ⚒️
+            - heading "Needlepoint Business Name Generator" [level=3] [ref=e94]
+            - paragraph [ref=e95]: "Needlepoint Business Name Generator is tuned for practicality: short roots, clean syllables, and names that look right on an invoice or a shop sign."
+          - link "🐝 Notary Public Business Name Generator Notary Public Business Name Generator avoids the tired suffix pile-ups and offers names that could pass a trademark squint on the first read." [ref=e96] [cursor=pointer]:
+            - /url: /notary-public-business-name-generator/
+            - generic [ref=e97]: 🐝
+            - heading "Notary Public Business Name Generator" [level=3] [ref=e98]
+            - paragraph [ref=e99]: Notary Public Business Name Generator avoids the tired suffix pile-ups and offers names that could pass a trademark squint on the first read.
+      - group [ref=e100]:
+        - generic "P 2 tools" [ref=e101] [cursor=pointer]:
+          - text: P
+          - generic [ref=e102]: 2 tools
+        - generic [ref=e103]:
+          - link "📡 Plumbing Business Name Generator When you need a name that works on a business card and a delivery van alike, start with Plumbing Business Name Generator." [ref=e104] [cursor=pointer]:
+            - /url: /plumbing-business-name-generator/
+            - generic [ref=e105]: 📡
+            - heading "Plumbing Business Name Generator" [level=3] [ref=e106]
+            - paragraph [ref=e107]: When you need a name that works on a business card and a delivery van alike, start with Plumbing Business Name Generator.
+          - link "📡 Podcast Network Name Generator The four styles in Podcast Network Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds." [ref=e108] [cursor=pointer]:
+            - /url: /podcast-network-name-generator/
+            - generic [ref=e109]: 📡
+            - heading "Podcast Network Name Generator" [level=3] [ref=e110]
+            - paragraph [ref=e111]: The four styles in Podcast Network Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds.
+      - group [ref=e112]:
+        - generic "Q 1 tools" [ref=e113] [cursor=pointer]:
+          - text: Q
+          - generic [ref=e114]: 1 tools
+        - link "🐝 Quiet Luxury Brand Name Generator Quiet Luxury Brand Name Generator gives you five names that would survive a lease negotiation — grounded, pronounceable, and free of obvious clichés." [ref=e116] [cursor=pointer]:
+          - /url: /quiet-luxury-brand-name-generator/
+          - generic [ref=e117]: 🐝
+          - heading "Quiet Luxury Brand Name Generator" [level=3] [ref=e118]
+          - paragraph [ref=e119]: Quiet Luxury Brand Name Generator gives you five names that would survive a lease negotiation — grounded, pronounceable, and free of obvious clichés.
+      - group [ref=e120]:
+        - generic "R 2 tools" [ref=e121] [cursor=pointer]:
+          - text: R
+          - generic [ref=e122]: 2 tools
+        - generic [ref=e123]:
+          - link "💼 Ramen Restaurant Name Generator Use Ramen Restaurant Name Generator to test naming directions fast — each of the four styles pulls the topic toward a different commercial register." [ref=e124] [cursor=pointer]:
+            - /url: /ramen-restaurant-name-generator/
+            - generic [ref=e125]: 💼
+            - heading "Ramen Restaurant Name Generator" [level=3] [ref=e126]
+            - paragraph [ref=e127]: Use Ramen Restaurant Name Generator to test naming directions fast — each of the four styles pulls the topic toward a different commercial register.
+          - link "📡 Restaurant Name Generator Run Restaurant Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad." [ref=e128] [cursor=pointer]:
+            - /url: /restaurant-name-generator/
+            - generic [ref=e129]: 📡
+            - heading "Restaurant Name Generator" [level=3] [ref=e130]
+            - paragraph [ref=e131]: Run Restaurant Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad.
+      - group [ref=e132]:
+        - generic "T 1 tools" [ref=e133] [cursor=pointer]:
+          - text: T
+          - generic [ref=e134]: 1 tools
+        - link "📡 Tutoring Business Name Generator Run Tutoring Business Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad." [ref=e136] [cursor=pointer]:
+          - /url: /tutoring-business-name-generator/
+          - generic [ref=e137]: 📡
+          - heading "Tutoring Business Name Generator" [level=3] [ref=e138]
+          - paragraph [ref=e139]: Run Tutoring Business Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad.
+      - group [ref=e140]:
+        - generic "V 2 tools" [ref=e141] [cursor=pointer]:
+          - text: V
+          - generic [ref=e142]: 2 tools
+        - generic [ref=e143]:
+          - link "📡 Virtual Assistant Business Name Generator Run Virtual Assistant Business Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad." [ref=e144] [cursor=pointer]:
+            - /url: /virtual-assistant-business-name-generator/
+            - generic [ref=e145]: 📡
+            - heading "Virtual Assistant Business Name Generator" [level=3] [ref=e146]
+            - paragraph [ref=e147]: Run Virtual Assistant Business Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad.
+          - link "🐝 Vlog Channel Name Generator Vlog Channel Name Generator avoids the tired suffix pile-ups and offers names that could pass a trademark squint on the first read." [ref=e148] [cursor=pointer]:
+            - /url: /vlog-channel-name-generator/
+            - generic [ref=e149]: 🐝
+            - heading "Vlog Channel Name Generator" [level=3] [ref=e150]
+            - paragraph [ref=e151]: Vlog Channel Name Generator avoids the tired suffix pile-ups and offers names that could pass a trademark squint on the first read.
+  - contentinfo [ref=e152]:
+    - generic [ref=e153]:
+      - generic [ref=e154]:
+        - heading "Explore" [level=3] [ref=e155]
+        - list [ref=e156]:
+          - listitem [ref=e157]:
+            - link "Business" [ref=e158] [cursor=pointer]:
+              - /url: /business/
+          - listitem [ref=e159]:
+            - link "Creative" [ref=e160] [cursor=pointer]:
+              - /url: /creative/
+          - listitem [ref=e161]:
+            - link "People" [ref=e162] [cursor=pointer]:
+              - /url: /people/
+          - listitem [ref=e163]:
+            - link "Fantasy & Gaming" [ref=e164] [cursor=pointer]:
+              - /url: /fantasy-gaming/
+          - listitem [ref=e165]:
+            - link "The generator directory" [ref=e166] [cursor=pointer]:
+              - /url: /ai-generators/
+      - generic [ref=e167]:
+        - heading "Policies" [level=3] [ref=e168]
+        - list [ref=e169]:
+          - listitem [ref=e170]:
+            - link "Privacy Policy" [ref=e171] [cursor=pointer]:
+              - /url: /privacy-policy/
+          - listitem [ref=e172]:
+            - link "Terms of Service" [ref=e173] [cursor=pointer]:
+              - /url: /terms-of-service/
+          - listitem [ref=e174]:
+            - link "Cookie Policy" [ref=e175] [cursor=pointer]:
+              - /url: /cookie-policy/
+          - listitem [ref=e176]:
+            - link "Disclaimer" [ref=e177] [cursor=pointer]:
+              - /url: /disclaimer/
+          - listitem [ref=e178]:
+            - link "DMCA" [ref=e179] [cursor=pointer]:
+              - /url: /dmca/
+          - listitem [ref=e180]:
+            - link "Accessibility" [ref=e181] [cursor=pointer]:
+              - /url: /accessibility/
+          - listitem [ref=e182]:
+            - link "FAQ" [ref=e183] [cursor=pointer]:
+              - /url: /faq/
+      - generic [ref=e184]:
+        - heading "Editors" [level=3] [ref=e185]
+        - list [ref=e186]:
+          - listitem [ref=e187]:
+            - link "Ruth Abbott" [ref=e188] [cursor=pointer]:
+              - /url: /author/ruth-abbott/
+          - listitem [ref=e189]:
+            - link "Victor Hale" [ref=e190] [cursor=pointer]:
+              - /url: /author/victor-hale/
+      - generic [ref=e191]:
+        - heading "Cedar Cabin" [level=3] [ref=e192]
+        - paragraph [ref=e193]: A small workshop of name generators across four shelves. Names are generated fresh and free; the cabin keeps no accounts. www.cedarcabin.cloud

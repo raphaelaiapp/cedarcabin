@@ -1,0 +1,6 @@
+name: "Cedar Cabin — Cloudflare Pages"
+compatibility_date: "2026-11-01"
+pages_build_output_dir = "dist"
+
+[vars]
+OPENROUTER_MODEL = "z-ai/glm-5.3-flash"

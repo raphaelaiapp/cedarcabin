@@ -1,0 +1,17 @@
+{
+  "name": "cedarcabin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cedar Cabin — Name Generator pSEO static site (zero npm deps)",
+  "scripts": {
+    "topics": "node scripts/topics.mjs",
+    "schedule": "node scripts/plan-schedule.mjs",
+    "build": "node scripts/build.mjs",
+    "fingerprint": "node scripts/fingerprint.mjs",
+    "audit": "node scripts/audit.mjs",
+    "preview:html": "node scripts/preview-html.mjs",
+    "dev": "npx wrangler pages dev dist"
+  },
+  "dependencies": {}
+}

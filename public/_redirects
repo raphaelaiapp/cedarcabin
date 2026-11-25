@@ -1,0 +1,2 @@
+# Cloudflare Pages redirects
+# 域名归一（apex → www）用 Cloudflare Redirect Rules 处理，不在此文件配置。

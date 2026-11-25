@@ -1,0 +1,21 @@
+{
+  "domain": "https://www.cedarcabin.cloud",
+  "brand": "Cedar Cabin",
+  "seed": "233207facaeb982a",
+  "canonicalKeys": {
+    "D1": "dark-night|base:hsl(217 16% 16.5%)|ink:#e8edf4|accent:hsl(36 69% 71%)|lightness:16.5|neutral:61%|hueShift:-2|flat:no-gradient",
+    "D2": "all-sans|stack:system-ui,-apple-system,'Helvetica Neue',Roboto,Arial|weightContrast:700/420|external:0",
+    "D3": "mid-radius-framed-flat|card:15px|tile:16px|heroBottom:40px|border:1px|shadow:0|filled:flat",
+    "D4": "dense-4|cols:4|heroCols:3|gap:30px|maxw:1330px|bp:1040px|fromRef:true",
+    "D5": "panels:hero>name-types>featured>fresh>editors>interests|hero:split|titles:fb4222fe237a|count:6|fromRefHome:true",
+    "D6": "grouped-collapse|innerGrid:3|cardTitle:1|cardDesc:1|accordion:details",
+    "D7": "tool-top-longread|formTop:true|articleBelow:true|relatedAt:article-end|relatedCount:4|sidebar:0|formWidth:750",
+    "D8": "color-emoji|families:quill,hive,crown,signal,orbit,ledger,lantern,meadow,tide,cinder,ember,forge|palette:ec9aae05fbd7|perFamily:4|homeMin:8|external:0|svgSemantic:0",
+    "D9": "h2:5|table:1|faq:5|opening:myth|links:7|words:1200-1500|wordPool:5|mythPool:0|padding:0",
+    "D10": "numbered-cards|prefix:ordinal|line:plaintext|copy:0|grid:1",
+    "D11": "mark+wordmark|favicon:same-source|appleTouch:same-source|svgMark:1|markTail:faaa794863f4",
+    "D12": "editors-2|eachCats:2|legal:sidebar-toc|tocGap:56/64|avatar:photo-jpeg-hash|illustrationNote:0"
+  },
+  "derivedAt": "2026-11-25T11:23:16.584Z",
+  "note": "由 fingerprint.mjs 派生，seed 233207facaeb982a，与台账各站 ≥6 维不同且 D1/D5/D7 ≥2 维不同。"
+}

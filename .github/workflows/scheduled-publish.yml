@@ -1,0 +1,46 @@
+name: Scheduled Publish
+
+on:
+  schedule:
+    # UTC 03:17，北京时间 11:17
+    - cron: '17 3 * * *'
+  workflow_dispatch: {}
+
+permissions: {}
+
+jobs:
+  check-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check due items in last 36h
+        id: check
+        run: |
+          DUE=$(node -e '
+            const fs = require("fs");
+            const gen = JSON.parse(fs.readFileSync("content/generators.json", "utf8"));
+            const now = Date.now();
+            const window = 36 * 3600 * 1000;
+            const due = gen.items.filter(it => {
+              const t = new Date(it.publishAt.replace("Z", "+00:00")).getTime();
+              return t > now - window && t <= now;
+            });
+            console.log(due.length);
+          ')
+          echo "due=$DUE" >> "$GITHUB_OUTPUT"
+
+      - name: Trigger deploy hook
+        id: hook
+        if: steps.check.outputs.due != '0'
+        env:
+          DEPLOY_HOOK_URL: ${{ secrets.DEPLOY_HOOK_URL }}
+        run: |
+          if [ -z "$DEPLOY_HOOK_URL" ]; then
+            echo "::error::DEPLOY_HOOK_URL secret 缺失"
+            exit 1
+          fi
+          HTTP=$(curl -s -o /dev/null -w "%{http_code}" -X POST "$DEPLOY_HOOK_URL")
+          if [ "$HTTP" != "200" ] && [ "$HTTP" != "201" ] && [ "$HTTP" != "202" ]; then
+            echo "::error::Deploy hook 返回 $HTTP"
+            exit 1
+          fi
+          echo "deploy hook triggered ($HTTP)"

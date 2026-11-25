@@ -1,0 +1,309 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Cedar Cabin" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img [ref=e5]
+        - text: Cedar Cabin
+      - navigation "Main" [ref=e8]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - link "Business" [ref=e10] [cursor=pointer]:
+          - /url: /business/
+        - link "Creative" [ref=e11] [cursor=pointer]:
+          - /url: /creative/
+        - link "People" [ref=e12] [cursor=pointer]:
+          - /url: /people/
+        - link "Fantasy & Gaming" [ref=e13] [cursor=pointer]:
+          - /url: /fantasy-gaming/
+        - link "About" [ref=e14] [cursor=pointer]:
+          - /url: /about-us/
+  - main [ref=e15]:
+    - generic [ref=e16]:
+      - img "Portrait of Ruth Abbott" [ref=e17]
+      - heading "Ruth Abbott" [level=1] [ref=e18]
+      - generic [ref=e19]: Editor · 2 categories
+      - paragraph [ref=e20]: Ruth keeps the Business and People shelves at Cedar Cabin. She reads every generator list before it goes live, checks that each style produces names you could actually put on a storefront or a birth certificate, and writes the practical notes under each tool. She does not touch the fantasy shelves — that is Victor’s side of the cabin, and the split keeps both of them honest.
+    - generic [ref=e21]:
+      - heading "Business — 22 generators" [level=2] [ref=e22]
+      - generic [ref=e23]:
+        - link "💼 Car Detailing Business Name Generator The four styles in Car Detailing Business Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds." [ref=e24] [cursor=pointer]:
+          - /url: /car-detailing-business-name-generator/
+          - generic [ref=e25]: 💼
+          - heading "Car Detailing Business Name Generator" [level=3] [ref=e26]
+          - paragraph [ref=e27]: The four styles in Car Detailing Business Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds.
+        - link "🐝 Car Wash Name Generator Car Wash Name Generator avoids the tired suffix pile-ups and offers names that could pass a trademark squint on the first read." [ref=e28] [cursor=pointer]:
+          - /url: /car-wash-name-generator/
+          - generic [ref=e29]: 🐝
+          - heading "Car Wash Name Generator" [level=3] [ref=e30]
+          - paragraph [ref=e31]: Car Wash Name Generator avoids the tired suffix pile-ups and offers names that could pass a trademark squint on the first read.
+        - link "📡 Church Name Generator When you need a name that works on a business card and a delivery van alike, start with Church Name Generator." [ref=e32] [cursor=pointer]:
+          - /url: /church-name-generator/
+          - generic [ref=e33]: 📡
+          - heading "Church Name Generator" [level=3] [ref=e34]
+          - paragraph [ref=e35]: When you need a name that works on a business card and a delivery van alike, start with Church Name Generator.
+        - link "⚒️ Courier Delivery Service Name Generator Courier Delivery Service Name Generator favours names with room to grow — useful when the venture might outlive its original niche." [ref=e36] [cursor=pointer]:
+          - /url: /courier-delivery-service-name-generator/
+          - generic [ref=e37]: ⚒️
+          - heading "Courier Delivery Service Name Generator" [level=3] [ref=e38]
+          - paragraph [ref=e39]: Courier Delivery Service Name Generator favours names with room to grow — useful when the venture might outlive its original niche.
+        - link "💼 Depop Shop Name Generator The four styles in Depop Shop Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds." [ref=e40] [cursor=pointer]:
+          - /url: /depop-shop-name-generator/
+          - generic [ref=e41]: 💼
+          - heading "Depop Shop Name Generator" [level=3] [ref=e42]
+          - paragraph [ref=e43]: The four styles in Depop Shop Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds.
+        - link "🌿 Garden Plant Business Name Generator Garden Plant Business Name Generator favours names with room to grow — useful when the venture might outlive its original niche." [ref=e44] [cursor=pointer]:
+          - /url: /garden-plant-business-name-generator/
+          - generic [ref=e45]: 🌿
+          - heading "Garden Plant Business Name Generator" [level=3] [ref=e46]
+          - paragraph [ref=e47]: Garden Plant Business Name Generator favours names with room to grow — useful when the venture might outlive its original niche.
+        - link "💼 Gym Name Generator The four styles in Gym Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds." [ref=e48] [cursor=pointer]:
+          - /url: /gym-name-generator/
+          - generic [ref=e49]: 💼
+          - heading "Gym Name Generator" [level=3] [ref=e50]
+          - paragraph [ref=e51]: The four styles in Gym Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds.
+        - link "📡 Ice Cream Flavor Name Generator Run Ice Cream Flavor Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad." [ref=e52] [cursor=pointer]:
+          - /url: /ice-cream-flavor-name-generator/
+          - generic [ref=e53]: 📡
+          - heading "Ice Cream Flavor Name Generator" [level=3] [ref=e54]
+          - paragraph [ref=e55]: Run Ice Cream Flavor Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad.
+        - link "📡 Ice Cream Shop Name Generator Run Ice Cream Shop Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad." [ref=e56] [cursor=pointer]:
+          - /url: /ice-cream-shop-name-generator/
+          - generic [ref=e57]: 📡
+          - heading "Ice Cream Shop Name Generator" [level=3] [ref=e58]
+          - paragraph [ref=e59]: Run Ice Cream Shop Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad.
+        - link "💼 Ice Name Generator The four styles in Ice Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds." [ref=e60] [cursor=pointer]:
+          - /url: /ice-name-generator/
+          - generic [ref=e61]: 💼
+          - heading "Ice Name Generator" [level=3] [ref=e62]
+          - paragraph [ref=e63]: The four styles in Ice Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds.
+        - link "🐝 Music School Name Generator Music School Name Generator gives you five names that would survive a lease negotiation — grounded, pronounceable, and free of obvious clichés." [ref=e64] [cursor=pointer]:
+          - /url: /music-school-name-generator/
+          - generic [ref=e65]: 🐝
+          - heading "Music School Name Generator" [level=3] [ref=e66]
+          - paragraph [ref=e67]: Music School Name Generator gives you five names that would survive a lease negotiation — grounded, pronounceable, and free of obvious clichés.
+        - 'link "⚒️ Nail Salon Name Generator Nail Salon Name Generator is tuned for practicality: short roots, clean syllables, and names that look right on an invoice or a shop sign." [ref=e68] [cursor=pointer]':
+          - /url: /nail-salon-name-generator/
+          - generic [ref=e69]: ⚒️
+          - heading "Nail Salon Name Generator" [level=3] [ref=e70]
+          - paragraph [ref=e71]: "Nail Salon Name Generator is tuned for practicality: short roots, clean syllables, and names that look right on an invoice or a shop sign."
+        - 'link "⚒️ Needlepoint Business Name Generator Needlepoint Business Name Generator is tuned for practicality: short roots, clean syllables, and names that look right on an invoice or a shop sign." [ref=e72] [cursor=pointer]':
+          - /url: /needlepoint-business-name-generator/
+          - generic [ref=e73]: ⚒️
+          - heading "Needlepoint Business Name Generator" [level=3] [ref=e74]
+          - paragraph [ref=e75]: "Needlepoint Business Name Generator is tuned for practicality: short roots, clean syllables, and names that look right on an invoice or a shop sign."
+        - link "🐝 Notary Public Business Name Generator Notary Public Business Name Generator avoids the tired suffix pile-ups and offers names that could pass a trademark squint on the first read." [ref=e76] [cursor=pointer]:
+          - /url: /notary-public-business-name-generator/
+          - generic [ref=e77]: 🐝
+          - heading "Notary Public Business Name Generator" [level=3] [ref=e78]
+          - paragraph [ref=e79]: Notary Public Business Name Generator avoids the tired suffix pile-ups and offers names that could pass a trademark squint on the first read.
+        - link "📡 Plumbing Business Name Generator When you need a name that works on a business card and a delivery van alike, start with Plumbing Business Name Generator." [ref=e80] [cursor=pointer]:
+          - /url: /plumbing-business-name-generator/
+          - generic [ref=e81]: 📡
+          - heading "Plumbing Business Name Generator" [level=3] [ref=e82]
+          - paragraph [ref=e83]: When you need a name that works on a business card and a delivery van alike, start with Plumbing Business Name Generator.
+        - link "📡 Podcast Network Name Generator The four styles in Podcast Network Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds." [ref=e84] [cursor=pointer]:
+          - /url: /podcast-network-name-generator/
+          - generic [ref=e85]: 📡
+          - heading "Podcast Network Name Generator" [level=3] [ref=e86]
+          - paragraph [ref=e87]: The four styles in Podcast Network Name Generator range from conservative to quietly bold, so you can calibrate how adventurous the brand sounds.
+        - link "🐝 Quiet Luxury Brand Name Generator Quiet Luxury Brand Name Generator gives you five names that would survive a lease negotiation — grounded, pronounceable, and free of obvious clichés." [ref=e88] [cursor=pointer]:
+          - /url: /quiet-luxury-brand-name-generator/
+          - generic [ref=e89]: 🐝
+          - heading "Quiet Luxury Brand Name Generator" [level=3] [ref=e90]
+          - paragraph [ref=e91]: Quiet Luxury Brand Name Generator gives you five names that would survive a lease negotiation — grounded, pronounceable, and free of obvious clichés.
+        - link "💼 Ramen Restaurant Name Generator Use Ramen Restaurant Name Generator to test naming directions fast — each of the four styles pulls the topic toward a different commercial register." [ref=e92] [cursor=pointer]:
+          - /url: /ramen-restaurant-name-generator/
+          - generic [ref=e93]: 💼
+          - heading "Ramen Restaurant Name Generator" [level=3] [ref=e94]
+          - paragraph [ref=e95]: Use Ramen Restaurant Name Generator to test naming directions fast — each of the four styles pulls the topic toward a different commercial register.
+        - link "📡 Restaurant Name Generator Run Restaurant Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad." [ref=e96] [cursor=pointer]:
+          - /url: /restaurant-name-generator/
+          - generic [ref=e97]: 📡
+          - heading "Restaurant Name Generator" [level=3] [ref=e98]
+          - paragraph [ref=e99]: Run Restaurant Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad.
+        - link "📡 Tutoring Business Name Generator Run Tutoring Business Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad." [ref=e100] [cursor=pointer]:
+          - /url: /tutoring-business-name-generator/
+          - generic [ref=e101]: 📡
+          - heading "Tutoring Business Name Generator" [level=3] [ref=e102]
+          - paragraph [ref=e103]: Run Tutoring Business Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad.
+        - link "📡 Virtual Assistant Business Name Generator Run Virtual Assistant Business Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad." [ref=e104] [cursor=pointer]:
+          - /url: /virtual-assistant-business-name-generator/
+          - generic [ref=e105]: 📡
+          - heading "Virtual Assistant Business Name Generator" [level=3] [ref=e106]
+          - paragraph [ref=e107]: Run Virtual Assistant Business Name Generator when the whiteboard session has stalled; every list leans toward names a customer can remember after one ad.
+        - link "🐝 Vlog Channel Name Generator Vlog Channel Name Generator avoids the tired suffix pile-ups and offers names that could pass a trademark squint on the first read." [ref=e108] [cursor=pointer]:
+          - /url: /vlog-channel-name-generator/
+          - generic [ref=e109]: 🐝
+          - heading "Vlog Channel Name Generator" [level=3] [ref=e110]
+          - paragraph [ref=e111]: Vlog Channel Name Generator avoids the tired suffix pile-ups and offers names that could pass a trademark squint on the first read.
+    - generic [ref=e112]:
+      - heading "People — 22 generators" [level=2] [ref=e113]
+      - generic [ref=e114]:
+        - link "🐝 Aesthetic Name Generator Aesthetic Name Generator balances familiarity and distinction, so the names fit a story world without tripping a reader." [ref=e115] [cursor=pointer]:
+          - /url: /aesthetic-name-generator/
+          - generic [ref=e116]: 🐝
+          - heading "Aesthetic Name Generator" [level=3] [ref=e117]
+          - paragraph [ref=e118]: Aesthetic Name Generator balances familiarity and distinction, so the names fit a story world without tripping a reader.
+        - 'link "👑 Afrikaner Name Generator Every Afrikaner Name Generator list is built to be mixed and matched: given names, surnames, and the space between them." [ref=e119] [cursor=pointer]':
+          - /url: /afrikaner-name-generator/
+          - generic [ref=e120]: 👑
+          - heading "Afrikaner Name Generator" [level=3] [ref=e121]
+          - paragraph [ref=e122]: "Every Afrikaner Name Generator list is built to be mixed and matched: given names, surnames, and the space between them."
+        - link "🌊 Algerian Name Generator Run Algerian Name Generator when you want names that sound like people, not placeholders — each style shifts the cultural register slightly." [ref=e123] [cursor=pointer]:
+          - /url: /algerian-name-generator/
+          - generic [ref=e124]: 🌊
+          - heading "Algerian Name Generator" [level=3] [ref=e125]
+          - paragraph [ref=e126]: Run Algerian Name Generator when you want names that sound like people, not placeholders — each style shifts the cultural register slightly.
+        - link "🐝 Belarusian Name Generator Belarusian Name Generator balances familiarity and distinction, so the names fit a story world without tripping a reader." [ref=e127] [cursor=pointer]:
+          - /url: /belarusian-name-generator/
+          - generic [ref=e128]: 🐝
+          - heading "Belarusian Name Generator" [level=3] [ref=e129]
+          - paragraph [ref=e130]: Belarusian Name Generator balances familiarity and distinction, so the names fit a story world without tripping a reader.
+        - link "👑 Celtic Town Name Generator The four styles in Celtic Town Name Generator move from everyday to heirloom, useful when you know the vibe but not the name." [ref=e131] [cursor=pointer]:
+          - /url: /celtic-town-name-generator/
+          - generic [ref=e132]: 👑
+          - heading "Celtic Town Name Generator" [level=3] [ref=e133]
+          - paragraph [ref=e134]: The four styles in Celtic Town Name Generator move from everyday to heirloom, useful when you know the vibe but not the name.
+        - link "🌊 Communist Name Generator Use Communist Name Generator to fill a cast list quickly — the ten-name sample below is a good sense-check before you commit." [ref=e135] [cursor=pointer]:
+          - /url: /communist-name-generator/
+          - generic [ref=e136]: 🌊
+          - heading "Communist Name Generator" [level=3] [ref=e137]
+          - paragraph [ref=e138]: Use Communist Name Generator to fill a cast list quickly — the ten-name sample below is a good sense-check before you commit.
+        - link "🌿 Coptic Name Generator Coptic Name Generator draws on real naming traditions and keeps the results believable enough for a character sheet or a baby-list." [ref=e139] [cursor=pointer]:
+          - /url: /coptic-name-generator/
+          - generic [ref=e140]: 🌿
+          - heading "Coptic Name Generator" [level=3] [ref=e141]
+          - paragraph [ref=e142]: Coptic Name Generator draws on real naming traditions and keeps the results believable enough for a character sheet or a baby-list.
+        - 'link "👑 Croatian Name Generator Every Croatian Name Generator list is built to be mixed and matched: given names, surnames, and the space between them." [ref=e143] [cursor=pointer]':
+          - /url: /croatian-name-generator/
+          - generic [ref=e144]: 👑
+          - heading "Croatian Name Generator" [level=3] [ref=e145]
+          - paragraph [ref=e146]: "Every Croatian Name Generator list is built to be mixed and matched: given names, surnames, and the space between them."
+        - link "🌿 Farmcore Aesthetic Name Generator Farmcore Aesthetic Name Generator balances familiarity and distinction, so the names fit a story world without tripping a reader." [ref=e147] [cursor=pointer]:
+          - /url: /farmcore-aesthetic-name-generator/
+          - generic [ref=e148]: 🌿
+          - heading "Farmcore Aesthetic Name Generator" [level=3] [ref=e149]
+          - paragraph [ref=e150]: Farmcore Aesthetic Name Generator balances familiarity and distinction, so the names fit a story world without tripping a reader.
+        - 'link "🌿 Kazakh Name Generator Kazakh Name Generator is careful with tone: respectful, era-aware, and free of costume-y collisions." [ref=e151] [cursor=pointer]':
+          - /url: /kazakh-name-generator/
+          - generic [ref=e152]: 🌿
+          - heading "Kazakh Name Generator" [level=3] [ref=e153]
+          - paragraph [ref=e154]: "Kazakh Name Generator is careful with tone: respectful, era-aware, and free of costume-y collisions."
+        - link "👑 Malayalam Name Generator The four styles in Malayalam Name Generator move from everyday to heirloom, useful when you know the vibe but not the name." [ref=e155] [cursor=pointer]:
+          - /url: /malayalam-name-generator/
+          - generic [ref=e156]: 👑
+          - heading "Malayalam Name Generator" [level=3] [ref=e157]
+          - paragraph [ref=e158]: The four styles in Malayalam Name Generator move from everyday to heirloom, useful when you know the vibe but not the name.
+        - link "🌊 Marshallese Name Generator Use Marshallese Name Generator to fill a cast list quickly — the ten-name sample below is a good sense-check before you commit." [ref=e159] [cursor=pointer]:
+          - /url: /marshallese-name-generator/
+          - generic [ref=e160]: 🌊
+          - heading "Marshallese Name Generator" [level=3] [ref=e161]
+          - paragraph [ref=e162]: Use Marshallese Name Generator to fill a cast list quickly — the ten-name sample below is a good sense-check before you commit.
+        - link "🐝 Medieval Clan Name Generator Medieval Clan Name Generator favours names that carry well across dialogue, labels, and chapter headings alike." [ref=e163] [cursor=pointer]:
+          - /url: /medieval-clan-name-generator/
+          - generic [ref=e164]: 🐝
+          - heading "Medieval Clan Name Generator" [level=3] [ref=e165]
+          - paragraph [ref=e166]: Medieval Clan Name Generator favours names that carry well across dialogue, labels, and chapter headings alike.
+        - link "🌊 Melanesian Name Generator Use Melanesian Name Generator to fill a cast list quickly — the ten-name sample below is a good sense-check before you commit." [ref=e167] [cursor=pointer]:
+          - /url: /melanesian-name-generator/
+          - generic [ref=e168]: 🌊
+          - heading "Melanesian Name Generator" [level=3] [ref=e169]
+          - paragraph [ref=e170]: Use Melanesian Name Generator to fill a cast list quickly — the ten-name sample below is a good sense-check before you commit.
+        - 'link "👑 Middle Name Generator Every Middle Name Generator list is built to be mixed and matched: given names, surnames, and the space between them." [ref=e171] [cursor=pointer]':
+          - /url: /middle-name-generator/
+          - generic [ref=e172]: 👑
+          - heading "Middle Name Generator" [level=3] [ref=e173]
+          - paragraph [ref=e174]: "Every Middle Name Generator list is built to be mixed and matched: given names, surnames, and the space between them."
+        - 'link "🌿 Mobian Name Generator Mobian Name Generator is careful with tone: respectful, era-aware, and free of costume-y collisions." [ref=e175] [cursor=pointer]':
+          - /url: /mobian-name-generator/
+          - generic [ref=e176]: 🌿
+          - heading "Mobian Name Generator" [level=3] [ref=e177]
+          - paragraph [ref=e178]: "Mobian Name Generator is careful with tone: respectful, era-aware, and free of costume-y collisions."
+        - link "🌿 Mongolian Name Generator Mongolian Name Generator draws on real naming traditions and keeps the results believable enough for a character sheet or a baby-list." [ref=e179] [cursor=pointer]:
+          - /url: /mongolian-name-generator/
+          - generic [ref=e180]: 🌿
+          - heading "Mongolian Name Generator" [level=3] [ref=e181]
+          - paragraph [ref=e182]: Mongolian Name Generator draws on real naming traditions and keeps the results believable enough for a character sheet or a baby-list.
+        - 'link "🌿 Moroccan Name Generator Moroccan Name Generator is careful with tone: respectful, era-aware, and free of costume-y collisions." [ref=e183] [cursor=pointer]':
+          - /url: /moroccan-name-generator/
+          - generic [ref=e184]: 🌿
+          - heading "Moroccan Name Generator" [level=3] [ref=e185]
+          - paragraph [ref=e186]: "Moroccan Name Generator is careful with tone: respectful, era-aware, and free of costume-y collisions."
+        - link "🏮 Mystic Name Generator The four styles in Mystic Name Generator move from everyday to heirloom, useful when you know the vibe but not the name." [ref=e187] [cursor=pointer]:
+          - /url: /mystic-name-generator/
+          - generic [ref=e188]: 🏮
+          - heading "Mystic Name Generator" [level=3] [ref=e189]
+          - paragraph [ref=e190]: The four styles in Mystic Name Generator move from everyday to heirloom, useful when you know the vibe but not the name.
+        - 'link "👑 Namibian Name Generator Every Namibian Name Generator list is built to be mixed and matched: given names, surnames, and the space between them." [ref=e191] [cursor=pointer]':
+          - /url: /namibian-name-generator/
+          - generic [ref=e192]: 👑
+          - heading "Namibian Name Generator" [level=3] [ref=e193]
+          - paragraph [ref=e194]: "Every Namibian Name Generator list is built to be mixed and matched: given names, surnames, and the space between them."
+        - link "🌊 Otome Isekai Name Generator Use Otome Isekai Name Generator to fill a cast list quickly — the ten-name sample below is a good sense-check before you commit." [ref=e195] [cursor=pointer]:
+          - /url: /otome-isekai-name-generator/
+          - generic [ref=e196]: 🌊
+          - heading "Otome Isekai Name Generator" [level=3] [ref=e197]
+          - paragraph [ref=e198]: Use Otome Isekai Name Generator to fill a cast list quickly — the ten-name sample below is a good sense-check before you commit.
+        - link "🌿 Soviet Name Generator Soviet Name Generator draws on real naming traditions and keeps the results believable enough for a character sheet or a baby-list." [ref=e199] [cursor=pointer]:
+          - /url: /soviet-name-generator/
+          - generic [ref=e200]: 🌿
+          - heading "Soviet Name Generator" [level=3] [ref=e201]
+          - paragraph [ref=e202]: Soviet Name Generator draws on real naming traditions and keeps the results believable enough for a character sheet or a baby-list.
+    - paragraph [ref=e204]: If a Business or People generator feels off, that is the shelf Ruth is responsible for.
+  - contentinfo [ref=e205]:
+    - generic [ref=e206]:
+      - generic [ref=e207]:
+        - heading "Explore" [level=3] [ref=e208]
+        - list [ref=e209]:
+          - listitem [ref=e210]:
+            - link "Business" [ref=e211] [cursor=pointer]:
+              - /url: /business/
+          - listitem [ref=e212]:
+            - link "Creative" [ref=e213] [cursor=pointer]:
+              - /url: /creative/
+          - listitem [ref=e214]:
+            - link "People" [ref=e215] [cursor=pointer]:
+              - /url: /people/
+          - listitem [ref=e216]:
+            - link "Fantasy & Gaming" [ref=e217] [cursor=pointer]:
+              - /url: /fantasy-gaming/
+          - listitem [ref=e218]:
+            - link "The generator directory" [ref=e219] [cursor=pointer]:
+              - /url: /ai-generators/
+      - generic [ref=e220]:
+        - heading "Policies" [level=3] [ref=e221]
+        - list [ref=e222]:
+          - listitem [ref=e223]:
+            - link "Privacy Policy" [ref=e224] [cursor=pointer]:
+              - /url: /privacy-policy/
+          - listitem [ref=e225]:
+            - link "Terms of Service" [ref=e226] [cursor=pointer]:
+              - /url: /terms-of-service/
+          - listitem [ref=e227]:
+            - link "Cookie Policy" [ref=e228] [cursor=pointer]:
+              - /url: /cookie-policy/
+          - listitem [ref=e229]:
+            - link "Disclaimer" [ref=e230] [cursor=pointer]:
+              - /url: /disclaimer/
+          - listitem [ref=e231]:
+            - link "DMCA" [ref=e232] [cursor=pointer]:
+              - /url: /dmca/
+          - listitem [ref=e233]:
+            - link "Accessibility" [ref=e234] [cursor=pointer]:
+              - /url: /accessibility/
+          - listitem [ref=e235]:
+            - link "FAQ" [ref=e236] [cursor=pointer]:
+              - /url: /faq/
+      - generic [ref=e237]:
+        - heading "Editors" [level=3] [ref=e238]
+        - list [ref=e239]:
+          - listitem [ref=e240]:
+            - link "Ruth Abbott" [ref=e241] [cursor=pointer]:
+              - /url: /author/ruth-abbott/
+          - listitem [ref=e242]:
+            - link "Victor Hale" [ref=e243] [cursor=pointer]:
+              - /url: /author/victor-hale/
+      - generic [ref=e244]:
+        - heading "Cedar Cabin" [level=3] [ref=e245]
+        - paragraph [ref=e246]: A small workshop of name generators across four shelves. Names are generated fresh and free; the cabin keeps no accounts. www.cedarcabin.cloud
