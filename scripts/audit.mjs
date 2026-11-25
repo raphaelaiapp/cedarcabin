@@ -518,7 +518,7 @@ const lines = [
 ];
 results.forEach((r, i) => lines.push(`| ${String(i + 1).padStart(2, '0')} | ${r.name} | ${r.ok ? 'PASS' : '**FAIL**'} | ${r.detail.replace(/\|/g, '/')} |`));
 writeFileSync(`${ROOT}AUDIT.md`, lines.join('\n') + '\n');
-writeFileSync(`${DIST}audit-results.json`, JSON.stringify({ pass, total: results.length, results }, null, 2));
+writeFileSync(`${DIST}/audit-results.json`, JSON.stringify({ pass, total: results.length, results }, null, 2));
 
 console.log(`\n=== AUDIT: ${pass}/${results.length} PASS ===`);
 for (const r of results.filter(r => !r.ok)) console.log(`  FAIL ${r.name}: ${r.detail}`);
