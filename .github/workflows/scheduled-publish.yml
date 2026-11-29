@@ -12,6 +12,9 @@ jobs:
   check-and-publish:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
       - name: Check due items in last 36h
         id: check
         run: |
