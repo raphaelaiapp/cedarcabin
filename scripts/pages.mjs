@@ -59,7 +59,7 @@ function footer() {
     <div><h3>Explore</h3><ul>${catLinks}<li><a href="/ai-generators/">The generator directory</a></li></ul></div>
     <div><h3>Policies</h3><ul>${pol}</ul></div>
     <div><h3>Editors</h3><ul>${eds}</ul></div>
-    <div><h3>Cedar Cabin</h3><p class="brand-note">A small workshop of name generators across four shelves. Names are generated fresh and free; the cabin keeps no accounts. ${DOMAIN.replace('https://', '')}</p></div>
+    <div><h3>Cedar Cabin</h3><p class="brand-note">A small collection of name generators in four categories. Names are generated fresh and free; the site keeps no accounts. ${DOMAIN.replace('https://', '')}</p></div>
   </div></footer>`;
 }
 
@@ -128,16 +128,16 @@ export function homePage(data, assetVersion, bannerFile) {
       <div>
         <span class="hero-badge">Free AI name generators</span>
         <h1>Names that feel built, not generated</h1>
-        <p class="lede">Cedar Cabin is a small workshop of naming tools on four shelves — Business, Creative, People, and Fantasy &amp; Gaming. Pick a style, add one sentence of context, and take home five names at a time as plain text.</p>
+        <p class="lede">Cedar Cabin is a small collection of naming tools in four categories — Business, Creative, People, and Fantasy &amp; Gaming. Pick a style, add one sentence of context, and take home five names at a time as plain text.</p>
         <div class="hero-cta"><a class="btn primary" href="/ai-generators/">Browse the directory</a><a class="btn" href="/business/">Start with Business</a></div>
       </div>
       <div class="hero-cards" aria-label="Sample name cards">${heroSamples}</div>
     </div>
   </div>
   <section class="section" id="name-types">
-    <span class="section-tag">The four shelves</span>
+    <span class="section-tag">The four categories</span>
     <h2>Name types we keep stocked</h2>
-    <p class="section-sub">Each shelf has its own brief, its own styles, and its own editor. Names are generated fresh on every click.</p>
+    <p class="section-sub">Each category has its own brief, its own styles, and its own editor. Names are generated fresh on every click.</p>
     <div class="cat-grid">${catCards}</div>
   </section>
   <section class="section" id="featured">
@@ -147,15 +147,15 @@ export function homePage(data, assetVersion, bannerFile) {
     <div class="strip">${featured}</div>
   </section>
   <section class="section" id="fresh">
-    <span class="section-tag">New on the shelves</span>
-    <h2>Fresh from the workshop</h2>
+    <span class="section-tag">New generators</span>
+    <h2>Recently added</h2>
     <p class="section-sub">The most recently published generators, still warm.</p>
     <div class="post-grid">${fresh}</div>
   </section>
   <section class="section" id="editors">
-    <span class="section-tag">Who keeps the cabin</span>
-    <h2>Two editors, four shelves</h2>
-    <p class="section-sub">Every generator belongs to exactly one editor and exactly one shelf.</p>
+    <span class="section-tag">The editors</span>
+    <h2>Two editors, four categories</h2>
+    <p class="section-sub">Every generator belongs to exactly one editor and exactly one category.</p>
     <div class="editor-grid">${editorCards}</div>
   </section>
   <section class="section" id="interests">
@@ -167,10 +167,10 @@ export function homePage(data, assetVersion, bannerFile) {
   const jsonLd = JSON.stringify({
     '@context': 'https://schema.org', '@type': 'WebSite',
     name: 'Cedar Cabin', url: DOMAIN + '/',
-    description: 'A workshop of free AI name generators across Business, Creative, People and Fantasy & Gaming shelves.',
+    description: 'A workshop of free AI name generators across the Business, Creative, People and Fantasy & Gaming categories.',
   });
   return layout({
-    title: 'Cedar Cabin — Free AI Name Generators for Every Shelf',
+    title: 'Cedar Cabin — Free AI Name Generators for Every Category',
     description: 'Free AI name generators across Business, Creative, People, and Fantasy & Gaming. Pick a style, add a sentence, get five names at a time as plain text.',
     body, activePath: '/', canonical: DOMAIN + '/', assetVersion, bannerFile, jsonLd,
   });
@@ -189,7 +189,7 @@ export function categoryPage(cat, publishedAll, data, assetVersion, bannerFile) 
   <section class="section" style="padding-top:44px">
     <span class="section-tag"><span class="emoji-icon">${emojiFor({ keyword: cat, category: cat, slug: cat })}</span> ${cat}</span>
     <h1>${cat === 'Fantasy & Gaming' ? 'Fantasy & Gaming name generators' : `${cat} name generators`}</h1>
-    <p class="section-sub">${items.length} live generators on this shelf. Groups collapse by first letter; every card carries its own description.</p>
+    <p class="section-sub">${items.length} live generators in this category. Groups collapse by first letter; every card carries its own description.</p>
     ${letters.map(L => `<details class="group" open><summary>${L} <span class="g-count">${groups[L].length} tools</span></summary><div class="group-body">${groups[L].map(it =>
       `<a class="dir-card" href="/${it.slug}/"><span class="emoji-icon">${emojiFor(it)}</span><h3>${escapeHtml(it.title)}</h3><p>${escapeHtml(cardDescription(it, publishedAll))}</p></a>`).join('')}</div></details>`).join('')}
   </section>
@@ -214,9 +214,9 @@ export function directoryPage(publishedAll, pageNo, perPage, data, assetVersion,
   const relNext = pageNo < totalPages ? `<link rel="next" href="${DOMAIN}/ai-generators/page/${pageNo + 1}/">` : '';
   const body = `<main class="wrap">
   <section class="section" style="padding-top:44px">
-    <span class="section-tag">Every tool on the shelves</span>
+    <span class="section-tag">Every tool on the site</span>
     <h1>The generator directory</h1>
-    <p class="section-sub">${publishedAll.length} live generators across four shelves, page ${pageNo} of ${totalPages}.</p>
+    <p class="section-sub">${publishedAll.length} live generators across four categories, page ${pageNo} of ${totalPages}.</p>
     <div class="dir-grid">${cards}</div>
     <div class="pagination">${prev}<span class="cur">${pageNo}</span>${next}</div>
   </section>
@@ -252,7 +252,7 @@ export function toolPage(item, publishedAll, data, assetVersion) {
     </form>
   </div>`;
   const av = data.avatars[editor.slug] || '';
-  const authorCard = `<div class="author-card"><img src="/avatars/${av}" alt="Portrait of ${editor.name}" width="56" height="56"><div><span class="ac-name">${editor.name}</span><span class="ac-role">Editor · 2 categories</span><p>Reviewed by ${editor.name.split(' ')[0]}, who keeps the ${editor.categories[0]} and ${editor.categories[1]} shelves. <a href="/author/${editor.slug}/">Author page</a></p></div></div>`;
+  const authorCard = `<div class="author-card"><img src="/avatars/${av}" alt="Portrait of ${editor.name}" width="56" height="56"><div><span class="ac-name">${editor.name}</span><span class="ac-role">Editor · 2 categories</span><p>Reviewed by ${editor.name.split(' ')[0]}, who looks after the ${editor.categories[0]} and ${editor.categories[1]} categories. <a href="/author/${editor.slug}/">Author page</a></p></div></div>`;
   const relatedHtml = `<section class="related"><h2>Related generators</h2><div class="related-grid">${related.map(r =>
     `<a class="post-card" href="/${r.slug}/"><span class="pc-cat">${r.category}</span><h3>${escapeHtml(r.title)}</h3><p>${escapeHtml(cardDescription(r, publishedAll))}</p></a>`).join('')}</div></section>`;
   const body = `<main class="wrap">
@@ -299,7 +299,7 @@ export function authorPage(editor, publishedAll, data, assetVersion) {
   const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@type': 'Person', name: editor.name, url: `${DOMAIN}/author/${editor.slug}/`, jobTitle: 'Editor', worksFor: { '@type': 'Organization', name: 'Cedar Cabin' } });
   return layout({
     title: `${editor.name} — Editor · 2 categories | Cedar Cabin`,
-    description: `${editor.name} keeps the ${editor.categories[0]} and ${editor.categories[1]} shelves at Cedar Cabin. Author page with every generator they are responsible for.`,
+    description: `${editor.name} looks after the ${editor.categories[0]} and ${editor.categories[1]} categories at Cedar Cabin. Author page with every generator they are responsible for.`,
     body, activePath: '', canonical: `${DOMAIN}/author/${editor.slug}/`, assetVersion, jsonLd,
   });
 }
@@ -350,10 +350,10 @@ export function legalPage(slug, data, assetVersion) {
 
 // ---------- 404 ----------
 export function notFoundPage(assetVersion) {
-  const body = `<main class="nf-wrap"><h1>404</h1><p>That shelf does not exist, or the generator has not been published yet. The directory below is the live index.</p><a class="btn primary" href="/ai-generators/">Go to the directory</a></main>`;
+  const body = `<main class="nf-wrap"><h1>404</h1><p>That page does not exist, or the generator has not been published yet. The directory below is the live index.</p><a class="btn primary" href="/ai-generators/">Go to the directory</a></main>`;
   return layout({
     title: 'Page Not Found — Cedar Cabin',
-    description: 'The page you asked for is not on the shelves. The generator directory is the live index.',
+    description: 'The page you asked for is not on the site. The generator directory is the live index.',
     body, activePath: '', canonical: `${DOMAIN}/404.html`, assetVersion,
   });
 }

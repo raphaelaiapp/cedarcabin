@@ -164,7 +164,7 @@ writeFileSync(`${DIST}/rss.xml`, `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
 <title>Cedar Cabin — newest name generators</title>
 <link>${DOMAIN}/</link>
-<description>New generators on the Cedar Cabin shelves.</description>
+<description>New generators on Cedar Cabin.</description>
 ${rssItems}
 </channel></rss>`);
 

@@ -10,14 +10,14 @@ export const EDITORS = [
   {
     slug: 'ruth-abbott', name: 'Ruth Abbott',
     categories: ['Business', 'People'],
-    intro: 'Ruth keeps the Business and People shelves at Cedar Cabin. She reads every generator list before it goes live, checks that each style produces names you could actually put on a storefront or a birth certificate, and writes the practical notes under each tool. She does not touch the fantasy shelves — that is Victor\u2019s side of the cabin, and the split keeps both of them honest.',
-    outro: 'If a Business or People generator feels off, that is the shelf Ruth is responsible for.',
+    intro: 'Ruth looks after the Business and People categories at Cedar Cabin. She reads every generator list before it goes live, checks that each style produces names you could actually put on a storefront or a birth certificate, and writes the practical notes under each tool. She does not handle the fantasy categories — that is Victor\u2019s side of the site, and the split keeps both of them honest.',
+    outro: 'If a Business or People generator feels off, that is the category Ruth is responsible for.',
   },
   {
     slug: 'victor-hale', name: 'Victor Hale',
     categories: ['Creative', 'Fantasy & Gaming'],
-    intro: 'Victor minds the Creative and Fantasy & Gaming shelves. He stress-tests every style against genre conventions — a mech name should sound like a mech, a vampire clan name should not sound like a bakery — and trims any list that drifts into parody. He does not handle business or real-world personal names; those belong to Ruth, and the boundary keeps each shelf sharp.',
-    outro: 'If a Creative or Fantasy & Gaming list misses the mark, that is the shelf Victor is responsible for.',
+    intro: 'Victor looks after the Creative and Fantasy & Gaming categories. He stress-tests every style against genre conventions — a mech name should sound like a mech, a vampire clan name should not sound like a bakery — and trims any list that drifts into parody. He does not handle business or real-world personal names; those belong to Ruth, and the boundary keeps each category sharp.',
+    outro: 'If a Creative or Fantasy & Gaming list misses the mark, that is the category Victor is responsible for.',
   },
 ];
 export const editorFor = (cat) => EDITORS.find(e => e.categories.includes(cat));
@@ -284,7 +284,7 @@ const H2_SETS = [
   { a: t => `Four shapes a ${t} name can take`, b: t => `The four styles, and what each one does` },
   { a: t => `A sample list worth scrolling through`, b: t => `Ten ${t} names to start from` },
   { a: t => `How the styles compare, and where each fits`, b: t => `Choosing a style for your ${t}` },
-  { a: t => `Turning a result into a real name`, b: t => `From five lines to one keeper` },
+  { a: t => `Turning a result into a real name`, b: t => `From five lines to one name you keep` },
 ];
 
 export function articleH2s(item) {
@@ -318,12 +318,12 @@ export function buildArticle(item, published, styles) {
   const parts = [];
 
   // 开场（著名作品/神话）+ 2 链接
-  parts.push(para(`${opening} The tool below follows that instinct: four deliberate styles, one short description from you, and ${'<span class="npc-phrase">5 names per click</span>'} that arrive as plain text you can paste anywhere. Two shelves worth browsing while you think: ${linkTag(li(0))} and ${linkTag(li(1))}.`));
+  parts.push(para(`${opening} The tool below follows that instinct: four deliberate styles, one short description from you, and ${'<span class="npc-phrase">5 names per click</span>'} that arrive as plain text you can paste anywhere. Two categories worth browsing while you think: ${linkTag(li(0))} and ${linkTag(li(1))}.`));
 
   // H2-1 工作原理
   parts.push(`<h2 id="how">${h2s[0]}</h2>`);
   parts.push(para(`You pick one of four styles, optionally add a sentence describing what the ${t} is for, and press generate. The request goes to a language model with a category-tuned brief: ${item.category === 'Business' ? 'brandable, pronounceable, legally plausible' : item.category === 'Creative' ? 'texture, rhythm, and a hint of story' : item.category === 'People' ? 'believable, respectful, era-appropriate' : 'genre-fluent and pronounceable at the table'}. What comes back is five lines, each formatted as Name (Specialty), so you get the name and a hint of what it implies in one read.`));
-  parts.push(para(`The description box matters more than it looks. One concrete sentence — ${meta.placeholder.toLowerCase().replace(/^example: /, 'say, ')} — steers every style at once. Skip it and the generator falls back to the broad middle of the ${t} space, which is fine for browsing and rarely what you ship. While the list loads, it is worth opening a second shelf for contrast: ${linkTag(li(2))} takes a very different angle on naming.`));
+  parts.push(para(`The description box matters more than it looks. One concrete sentence — ${meta.placeholder.toLowerCase().replace(/^example: /, 'say, ')} — steers every style at once. Skip it and the generator falls back to the broad middle of the ${t} space, which is fine for browsing and rarely what you ship. While the list loads, it is worth opening a second category for contrast: ${linkTag(li(2))} takes a very different angle on naming.`));
 
   // H2-2 四种形态
   parts.push(`<h2 id="styles">${h2s[1]}</h2>`);
@@ -331,7 +331,7 @@ export function buildArticle(item, published, styles) {
     grounded: `keeps both feet on the ground: plain roots, believable weight, the kind of name that needs no explanation in a sentence`,
     luminous: `pushes brighter and more idealised — polished sounds, aspirational ring, the register of launch pages and dedications`,
     weathered: `ages everything a few decades or a few centuries, giving you names that sound like they already have a history`,
-    oblique: `walks around the obvious answer on purpose, which is where the keepers hide when every direct attempt sounds stale`,
+    oblique: `walks around the obvious answer on purpose, which is where the good ones hide when every direct attempt sounds stale`,
   };
   parts.push(para(`Each style is a different assumption about what a ${t} can sound like. <strong>${styles[0].name} ${styles[0].emoji}</strong> ${styleDescs.grounded}. <strong>${styles[1].name} ${styles[1].emoji}</strong> ${styleDescs.luminous}. <strong>${styles[2].name} ${styles[2].emoji}</strong> ${styleDescs.weathered}. And <strong>${styles[3].name} ${styles[3].emoji}</strong> ${styleDescs.oblique}. None of the four is the "correct" one; the right question is which assumption your project can carry.`));
 
@@ -339,7 +339,7 @@ export function buildArticle(item, published, styles) {
   parts.push(`<h2 id="sample">${h2s[2]}</h2>`);
   parts.push(para(`Here are ten examples in the style this page ships with, so you can judge the register before spending a click: these are the shapes and lengths the generator tends toward for a ${t}.`));
   parts.push(`<ul class="sample-list">${samples.map(s => `<li>${s}</li>`).join('')}</ul>`);
-  parts.push(para(`Notice what the list does and does not do: consistent length bands, no template suffixes, and enough variety that picking one does not feel like picking its siblings. If you want the same breadth in an adjacent space, ${linkTag(li(3))} and ${linkTag(li(4))} are the closest shelves.`));
+  parts.push(para(`Notice what the list does and does not do: consistent length bands, no template suffixes, and enough variety that picking one does not feel like picking its siblings. If you want the same breadth in an adjacent space, ${linkTag(li(3))} and ${linkTag(li(4))} are the closest categories.`));
 
   // H2-4 对比表
   parts.push(`<h2 id="compare">${h2s[3]}</h2>`);
