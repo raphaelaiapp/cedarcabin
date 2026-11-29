@@ -1,0 +1,313 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Cedar Cabin — home" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img "Cedar Cabin" [ref=e5]
+      - navigation "Main" [ref=e6]:
+        - link "Home" [ref=e7] [cursor=pointer]:
+          - /url: /
+        - link "Business" [ref=e8] [cursor=pointer]:
+          - /url: /business/
+        - link "Creative" [ref=e9] [cursor=pointer]:
+          - /url: /creative/
+        - link "People" [ref=e10] [cursor=pointer]:
+          - /url: /people/
+        - link "Fantasy & Gaming" [ref=e11] [cursor=pointer]:
+          - /url: /fantasy-gaming/
+        - link "About" [ref=e12] [cursor=pointer]:
+          - /url: /about-us/
+  - main [ref=e13]:
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e19]: Free AI name generators
+        - heading "Names that feel built, not generated" [level=1] [ref=e20]
+        - paragraph [ref=e21]: Cedar Cabin is a small collection of naming tools in four categories — Business, Creative, People, and Fantasy & Gaming. Pick a style, add one sentence of context, and take home five names at a time as plain text.
+        - generic [ref=e22]:
+          - link "Browse the directory" [ref=e23] [cursor=pointer]:
+            - /url: /ai-generators/
+          - link "Start with Business" [ref=e24] [cursor=pointer]:
+            - /url: /business/
+      - generic "Sample name cards" [ref=e25]:
+        - link "👑 Ythill Brightmantle Fantasy & Gaming" [ref=e26] [cursor=pointer]:
+          - /url: /3d-printer-name-generator/
+          - generic [ref=e27]: 👑 Ythill Brightmantle
+          - generic [ref=e28]: Fantasy & Gaming
+        - link "🍯 Greta Halloran People" [ref=e29] [cursor=pointer]:
+          - /url: /aesthetic-name-generator/
+          - generic [ref=e30]: 🍯 Greta Halloran
+          - generic [ref=e31]: People
+        - link "🛡️ Imani Ashworth People" [ref=e32] [cursor=pointer]:
+          - /url: /afrikaner-name-generator/
+          - generic [ref=e33]: 🛡️ Imani Ashworth
+          - generic [ref=e34]: People
+        - link "💧 Bram Iversen People" [ref=e35] [cursor=pointer]:
+          - /url: /algerian-name-generator/
+          - generic [ref=e36]: 💧 Bram Iversen
+          - generic [ref=e37]: People
+    - region "Cedar Cabin at a glance" [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]: Cedar Cabin at a glance
+        - heading "The site in four numbers" [level=2] [ref=e41]
+        - generic [ref=e43]:
+          - generic [ref=e44]:
+            - generic [ref=e45]: 12K+
+            - generic [ref=e46]: Names Generated Daily
+          - generic [ref=e47]:
+            - generic [ref=e48]: 2,400+
+            - generic [ref=e49]: Daily Visitors
+          - generic [ref=e50]:
+            - generic [ref=e51]: 870+
+            - generic [ref=e52]: Style Options
+          - generic [ref=e53]:
+            - generic [ref=e54]: 99.9%
+            - generic [ref=e55]: Uptime
+    - generic [ref=e56]:
+      - generic [ref=e57]: The four categories
+      - heading "Name types we keep stocked" [level=2] [ref=e58]
+      - paragraph [ref=e59]: Each category has its own brief, its own styles, and its own editor. Names are generated fresh on every click.
+      - generic [ref=e60]:
+        - link "💼 Business Shop fronts, studios, services and brands that need a name a customer can remember after one ad. 24 generators" [ref=e61] [cursor=pointer]:
+          - /url: /business/
+          - generic [ref=e62]: 💼
+          - heading "Business" [level=3] [ref=e63]
+          - paragraph [ref=e64]: Shop fronts, studios, services and brands that need a name a customer can remember after one ad.
+          - generic [ref=e65]: 24 generators
+        - link "🖋️ Creative Projects, channels, bands and works that deserve a handle with texture and rhythm. 24 generators" [ref=e66] [cursor=pointer]:
+          - /url: /creative/
+          - generic [ref=e67]: 🖋️
+          - heading "Creative" [level=3] [ref=e68]
+          - paragraph [ref=e69]: Projects, channels, bands and works that deserve a handle with texture and rhythm.
+          - generic [ref=e70]: 24 generators
+        - link "👑 People Believable personal names across cultures and eras — for characters, personas and lists. 24 generators" [ref=e71] [cursor=pointer]:
+          - /url: /people/
+          - generic [ref=e72]: 👑
+          - heading "People" [level=3] [ref=e73]
+          - paragraph [ref=e74]: Believable personal names across cultures and eras — for characters, personas and lists.
+          - generic [ref=e75]: 24 generators
+        - link "🪐 Fantasy & Gaming Clans, characters, servers and worlds — lore weight that stays pronounceable. 24 generators" [ref=e76] [cursor=pointer]:
+          - /url: /fantasy-gaming/
+          - generic [ref=e77]: 🪐
+          - heading "Fantasy & Gaming" [level=3] [ref=e78]
+          - paragraph [ref=e79]: Clans, characters, servers and worlds — lore weight that stays pronounceable.
+          - generic [ref=e80]: 24 generators
+    - generic [ref=e81]:
+      - generic [ref=e82]: Workbench picks
+      - heading "Featured this week" [level=2] [ref=e83]
+      - paragraph [ref=e84]: A rotating strip of tools worth a first click.
+      - generic [ref=e85]:
+        - link "🔥 Avatar Last Name Airbender Name Generator Fantasy & Gaming" [ref=e86] [cursor=pointer]:
+          - /url: /avatar-last-name-airbender-name-generator/
+          - generic [ref=e87]: 🔥
+          - generic [ref=e88]: Avatar Last Name Airbender Name Generator
+          - generic [ref=e89]: Fantasy & Gaming
+        - link "🪐 Beastars Name Generator Fantasy & Gaming" [ref=e90] [cursor=pointer]:
+          - /url: /beastars-name-generator/
+          - generic [ref=e91]: 🪐
+          - generic [ref=e92]: Beastars Name Generator
+          - generic [ref=e93]: Fantasy & Gaming
+        - link "🐝 Belarusian Name Generator People" [ref=e94] [cursor=pointer]:
+          - /url: /belarusian-name-generator/
+          - generic [ref=e95]: 🐝
+          - generic [ref=e96]: Belarusian Name Generator
+          - generic [ref=e97]: People
+        - link "🏮 Broadway Musical Name Generator Creative" [ref=e98] [cursor=pointer]:
+          - /url: /broadway-musical-name-generator/
+          - generic [ref=e99]: 🏮
+          - generic [ref=e100]: Broadway Musical Name Generator
+          - generic [ref=e101]: Creative
+        - link "🐝 Build Bear Name Generator Creative" [ref=e102] [cursor=pointer]:
+          - /url: /build-bear-name-generator/
+          - generic [ref=e103]: 🐝
+          - generic [ref=e104]: Build Bear Name Generator
+          - generic [ref=e105]: Creative
+        - link "☄️ Candle Company Name Generator Creative" [ref=e106] [cursor=pointer]:
+          - /url: /candle-company-name-generator/
+          - generic [ref=e107]: ☄️
+          - generic [ref=e108]: Candle Company Name Generator
+          - generic [ref=e109]: Creative
+        - link "👑 Captain Tsubasa Name Generator Fantasy & Gaming" [ref=e110] [cursor=pointer]:
+          - /url: /captain-tsubasa-name-generator/
+          - generic [ref=e111]: 👑
+          - generic [ref=e112]: Captain Tsubasa Name Generator
+          - generic [ref=e113]: Fantasy & Gaming
+        - link "💼 Car Detailing Business Name Generator Business" [ref=e114] [cursor=pointer]:
+          - /url: /car-detailing-business-name-generator/
+          - generic [ref=e115]: 💼
+          - generic [ref=e116]: Car Detailing Business Name Generator
+          - generic [ref=e117]: Business
+    - generic [ref=e118]:
+      - generic [ref=e119]: New generators
+      - heading "Recently added" [level=2] [ref=e120]
+      - paragraph [ref=e121]: The most recently published generators, still warm.
+      - generic [ref=e122]:
+        - link "Business Car Wash Name Generator Car Wash Name Generator avoids the tired suffix pile-ups and offers names that could pass a trademark squint on the first read." [ref=e123] [cursor=pointer]:
+          - /url: /car-wash-name-generator/
+          - generic [ref=e124]: Business
+          - heading "Car Wash Name Generator" [level=3] [ref=e125]
+          - paragraph [ref=e126]: Car Wash Name Generator avoids the tired suffix pile-ups and offers names that could pass a trademark squint on the first read.
+        - link "People Celtic Town Name Generator The four styles in Celtic Town Name Generator move from everyday to heirloom, useful when you know the vibe but not the name." [ref=e127] [cursor=pointer]:
+          - /url: /celtic-town-name-generator/
+          - generic [ref=e128]: People
+          - heading "Celtic Town Name Generator" [level=3] [ref=e129]
+          - paragraph [ref=e130]: The four styles in Celtic Town Name Generator move from everyday to heirloom, useful when you know the vibe but not the name.
+        - link "Business Church Name Generator When you need a name that works on a business card and a delivery van alike, start with Church Name Generator." [ref=e131] [cursor=pointer]:
+          - /url: /church-name-generator/
+          - generic [ref=e132]: Business
+          - heading "Church Name Generator" [level=3] [ref=e133]
+          - paragraph [ref=e134]: When you need a name that works on a business card and a delivery van alike, start with Church Name Generator.
+        - link "Fantasy & Gaming Clair Obscur Expedition 33 Name Generator Every Clair Obscur Expedition 33 Name Generator list holds together as a set — useful when your world needs names that sound like they came from one place." [ref=e135] [cursor=pointer]:
+          - /url: /clair-obscur-expedition-33-name-generator/
+          - generic [ref=e136]: Fantasy & Gaming
+          - heading "Clair Obscur Expedition 33 Name Generator" [level=3] [ref=e137]
+          - paragraph [ref=e138]: Every Clair Obscur Expedition 33 Name Generator list holds together as a set — useful when your world needs names that sound like they came from one place.
+        - link "People Communist Name Generator Use Communist Name Generator to fill a cast list quickly — the ten-name sample below is a good sense-check before you commit." [ref=e139] [cursor=pointer]:
+          - /url: /communist-name-generator/
+          - generic [ref=e140]: People
+          - heading "Communist Name Generator" [level=3] [ref=e141]
+          - paragraph [ref=e142]: Use Communist Name Generator to fill a cast list quickly — the ten-name sample below is a good sense-check before you commit.
+        - link "People Coptic Name Generator Coptic Name Generator draws on real naming traditions and keeps the results believable enough for a character sheet or a baby-list." [ref=e143] [cursor=pointer]:
+          - /url: /coptic-name-generator/
+          - generic [ref=e144]: People
+          - heading "Coptic Name Generator" [level=3] [ref=e145]
+          - paragraph [ref=e146]: Coptic Name Generator draws on real naming traditions and keeps the results believable enough for a character sheet or a baby-list.
+        - link "Business Courier Delivery Service Name Generator Courier Delivery Service Name Generator favours names with room to grow — useful when the venture might outlive its original niche." [ref=e147] [cursor=pointer]:
+          - /url: /courier-delivery-service-name-generator/
+          - generic [ref=e148]: Business
+          - heading "Courier Delivery Service Name Generator" [level=3] [ref=e149]
+          - paragraph [ref=e150]: Courier Delivery Service Name Generator favours names with room to grow — useful when the venture might outlive its original niche.
+        - 'link "People Croatian Name Generator Every Croatian Name Generator list is built to be mixed and matched: given names, surnames, and the space between them." [ref=e151] [cursor=pointer]':
+          - /url: /croatian-name-generator/
+          - generic [ref=e152]: People
+          - heading "Croatian Name Generator" [level=3] [ref=e153]
+          - paragraph [ref=e154]: "Every Croatian Name Generator list is built to be mixed and matched: given names, surnames, and the space between them."
+        - link "Fantasy & Gaming D&D Catfolk Name Generator D&D Catfolk Name Generator gives each result a specialty tag, so you can grab the name and the backstory hint in one go." [ref=e155] [cursor=pointer]:
+          - /url: /d-and-d-catfolk-name-generator/
+          - generic [ref=e156]: Fantasy & Gaming
+          - heading "D&D Catfolk Name Generator" [level=3] [ref=e157]
+          - paragraph [ref=e158]: D&D Catfolk Name Generator gives each result a specialty tag, so you can grab the name and the backstory hint in one go.
+    - generic [ref=e159]:
+      - generic [ref=e160]: The editors
+      - heading "Two editors, four categories" [level=2] [ref=e161]
+      - paragraph [ref=e162]: Every generator belongs to exactly one editor and exactly one category.
+      - generic [ref=e163]:
+        - link "Portrait of Ruth Abbott Ruth Abbott Editor · 2 categories Business & People" [ref=e164] [cursor=pointer]:
+          - /url: /author/ruth-abbott/
+          - img "Portrait of Ruth Abbott" [ref=e165]
+          - generic [ref=e166]:
+            - heading "Ruth Abbott" [level=3] [ref=e167]
+            - generic [ref=e168]: Editor · 2 categories
+            - paragraph [ref=e169]: Business & People
+        - link "Portrait of Victor Hale Victor Hale Editor · 2 categories Creative & Fantasy & Gaming" [ref=e170] [cursor=pointer]:
+          - /url: /author/victor-hale/
+          - img "Portrait of Victor Hale" [ref=e171]
+          - generic [ref=e172]:
+            - heading "Victor Hale" [level=3] [ref=e173]
+            - generic [ref=e174]: Editor · 2 categories
+            - paragraph [ref=e175]: Creative & Fantasy & Gaming
+    - generic [ref=e176]:
+      - generic [ref=e177]: Browse by interest
+      - heading "Pick a direction" [level=2] [ref=e178]
+      - generic [ref=e179]:
+        - link "Depop Shop names" [ref=e180] [cursor=pointer]:
+          - /url: /depop-shop-name-generator/
+        - link "Devil May Cry names" [ref=e181] [cursor=pointer]:
+          - /url: /devil-may-cry-name-generator/
+        - link "Dragonbane names" [ref=e182] [cursor=pointer]:
+          - /url: /dragonbane-name-generator/
+        - link "Dreamcore names" [ref=e183] [cursor=pointer]:
+          - /url: /dreamcore-name-generator/
+        - link "Eldrich names" [ref=e184] [cursor=pointer]:
+          - /url: /eldrich-name-generator/
+        - link "Fantasy Basketball Team names" [ref=e185] [cursor=pointer]:
+          - /url: /fantasy-basketball-team-name-generator/
+        - link "Farmcore Aesthetic names" [ref=e186] [cursor=pointer]:
+          - /url: /farmcore-aesthetic-name-generator/
+        - link "Five Nights At Freddy S names" [ref=e187] [cursor=pointer]:
+          - /url: /five-nights-at-freddy-s-name-generator/
+        - link "Frutiger Aero names" [ref=e188] [cursor=pointer]:
+          - /url: /frutiger-aero-name-generator/
+        - link "Gamertag Gamer names" [ref=e189] [cursor=pointer]:
+          - /url: /gamertag-gamer-name-generator/
+        - link "Garden Plant Business names" [ref=e190] [cursor=pointer]:
+          - /url: /garden-plant-business-name-generator/
+        - link "Gyaru names" [ref=e191] [cursor=pointer]:
+          - /url: /gyaru-name-generator/
+        - link "Gym names" [ref=e192] [cursor=pointer]:
+          - /url: /gym-name-generator/
+        - link "Half Dragon names" [ref=e193] [cursor=pointer]:
+          - /url: /half-dragon-name-generator/
+        - link "Harpy names" [ref=e194] [cursor=pointer]:
+          - /url: /harpy-name-generator/
+        - link "Ice Cream Flavor names" [ref=e195] [cursor=pointer]:
+          - /url: /ice-cream-flavor-name-generator/
+  - contentinfo [ref=e196]:
+    - generic [ref=e197]:
+      - generic [ref=e198]:
+        - heading "Explore" [level=3] [ref=e199]
+        - list [ref=e200]:
+          - listitem [ref=e201]:
+            - link "Business" [ref=e202] [cursor=pointer]:
+              - /url: /business/
+          - listitem [ref=e203]:
+            - link "Creative" [ref=e204] [cursor=pointer]:
+              - /url: /creative/
+          - listitem [ref=e205]:
+            - link "People" [ref=e206] [cursor=pointer]:
+              - /url: /people/
+          - listitem [ref=e207]:
+            - link "Fantasy & Gaming" [ref=e208] [cursor=pointer]:
+              - /url: /fantasy-gaming/
+          - listitem [ref=e209]:
+            - link "The generator directory" [ref=e210] [cursor=pointer]:
+              - /url: /ai-generators/
+      - generic [ref=e211]:
+        - heading "Policies" [level=3] [ref=e212]
+        - list [ref=e213]:
+          - listitem [ref=e214]:
+            - link "Privacy Policy" [ref=e215] [cursor=pointer]:
+              - /url: /privacy-policy/
+          - listitem [ref=e216]:
+            - link "Terms of Service" [ref=e217] [cursor=pointer]:
+              - /url: /terms-of-service/
+          - listitem [ref=e218]:
+            - link "Cookie Policy" [ref=e219] [cursor=pointer]:
+              - /url: /cookie-policy/
+          - listitem [ref=e220]:
+            - link "Disclaimer" [ref=e221] [cursor=pointer]:
+              - /url: /disclaimer/
+          - listitem [ref=e222]:
+            - link "DMCA" [ref=e223] [cursor=pointer]:
+              - /url: /dmca/
+          - listitem [ref=e224]:
+            - link "Accessibility" [ref=e225] [cursor=pointer]:
+              - /url: /accessibility/
+          - listitem [ref=e226]:
+            - link "FAQ" [ref=e227] [cursor=pointer]:
+              - /url: /faq/
+          - listitem [ref=e228]:
+            - link "Contact Us" [ref=e229] [cursor=pointer]:
+              - /url: /contact-us/
+      - generic [ref=e230]:
+        - heading "Editors" [level=3] [ref=e231]
+        - list [ref=e232]:
+          - listitem [ref=e233]:
+            - link "Ruth Abbott" [ref=e234] [cursor=pointer]:
+              - /url: /author/ruth-abbott/
+          - listitem [ref=e235]:
+            - link "Victor Hale" [ref=e236] [cursor=pointer]:
+              - /url: /author/victor-hale/
+      - generic [ref=e237]:
+        - heading "Cedar Cabin" [level=3] [ref=e238]
+        - paragraph [ref=e239]:
+          - img [ref=e240]
+          - text: A small collection of name generators in four categories. Names are generated fresh and free; the site keeps no accounts. www.cedarcabin.cloud
+    - generic [ref=e243]:
+      - generic [ref=e244]: © 2026 Cedar Cabin · Free name generators, no account needed
+      - generic [ref=e245]:
+        - link "About" [ref=e246] [cursor=pointer]:
+          - /url: /about-us/
+        - link "Contact" [ref=e247] [cursor=pointer]:
+          - /url: /contact-us/
+        - link "FAQ" [ref=e248] [cursor=pointer]:
+          - /url: /faq/

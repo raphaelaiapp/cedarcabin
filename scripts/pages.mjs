@@ -4,6 +4,7 @@ import { CATEGORIES, CAT_SLUGS, EDITORS, familyFor, emojiFor, topicOf, cardDescr
 import { renderLegalBody, LEGAL_BASELINE, LEGAL_DATES, fmtDate } from './legal.mjs';
 
 const DOMAIN = 'https://www.cedarcabin.cloud';
+const LOGO_FILE = 'logo-7a48c964c6c8.png'; // 雪松小屋金色标志（内容 hash 文件名）
 
 // ---------- 品牌图形标（图形 mark + 字标，favicon 同源） ----------
 export function brandMark(size = 28) {
@@ -47,7 +48,7 @@ function header(activePath) {
     const isActive = activePath && it.match(activePath);
     return `<a href="${it.href}"${isActive ? ' class="active" aria-current="page"' : ''}>${it.label}</a>`;
   }).join('');
-  return `<header class="site-header"><div class="bar"><a href="/" class="brand">${brandMark()}<span class="brand-word">Cedar Cabin</span></a><nav class="main-menu" aria-label="Main">${links}</nav></div></header>`;
+  return `<header class="site-header"><div class="bar"><a href="/" class="brand" aria-label="Cedar Cabin — home"><img class="brand-logo" src="/assets/${LOGO_FILE}" alt="Cedar Cabin" width="2137" height="736"></a><nav class="main-menu" aria-label="Main">${links}</nav></div></header>`;
 }
 
 function footer() {

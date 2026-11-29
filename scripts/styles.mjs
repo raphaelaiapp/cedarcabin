@@ -48,6 +48,7 @@ img{max-width:100%}
 .site-header .bar{max-width:var(--maxw);margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:20px}
 .brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:${wMain};font-size:17px;letter-spacing:.01em}
 .brand svg{display:block;filter:drop-shadow(0 1px 4px rgba(0,0,0,.35))}
+.brand-logo{display:block;height:38px;width:auto;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
 .brand-word{background:linear-gradient(180deg,var(--ink),hsl(${base.split(' ')[0]} 18% 78%));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .main-menu{display:flex;gap:5px;margin-left:auto;flex-wrap:nowrap;align-items:center}
 .main-menu a{padding:7px 15px;border-radius:999px;font-size:14px;font-weight:500;color:var(--muted);border:1px solid transparent;white-space:nowrap;transition:color .15s ease,background-color .15s ease,border-color .15s ease}
