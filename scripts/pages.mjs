@@ -52,7 +52,7 @@ function header(activePath) {
 
 function footer() {
   const catLinks = CATEGORIES.map(c => `<li><a href="/${CAT_SLUGS[c]}/">${c}</a></li>`).join('');
-  const pol = [['/privacy-policy/', 'Privacy Policy'], ['/terms-of-service/', 'Terms of Service'], ['/cookie-policy/', 'Cookie Policy'], ['/disclaimer/', 'Disclaimer'], ['/dmca/', 'DMCA'], ['/accessibility/', 'Accessibility'], ['/faq/', 'FAQ']]
+  const pol = [['/privacy-policy/', 'Privacy Policy'], ['/terms-of-service/', 'Terms of Service'], ['/cookie-policy/', 'Cookie Policy'], ['/disclaimer/', 'Disclaimer'], ['/dmca/', 'DMCA'], ['/accessibility/', 'Accessibility'], ['/faq/', 'FAQ'], ['/contact-us/', 'Contact Us']]
     .map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join('');
   const eds = EDITORS.map(e => `<li><a href="/author/${e.slug}/">${e.name}</a></li>`).join('');
   const year = new Date().getUTCFullYear();
