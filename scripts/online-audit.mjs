@@ -108,9 +108,29 @@ try {
 }
 
 // 9. 关键页面抽查
-for (const p of ['/', '/ai-generators/', '/about-us/', '/robots.txt', '/404-page-not-exist/']) {
+for (const p of ['/', '/ai-generators/', '/about-us/', '/robots.txt']) {
   const r = await fetch(`${base}${p}`);
   ok(`09 ${p}`, r.status === 200, `status ${r.status}`);
+}
+{
+  // 未知路径：应为普通 404（静态 404.html，404 状态本身不被收录）
+  const r1 = await fetch(`${base}/404-page-not-exist/`);
+  ok('09 /404-page-not-exist/（应为 404 + no-store）',
+     r1.status === 404 && (r1.headers.get('cache-control') || '').includes('no-store'),
+     `status ${r1.status}`);
+  // 未到期的真实排期 slug：middleware 应 404 + noindex + no-store
+  const gen = JSON.parse(readFileSync(`${ROOT}content/generators.json`, 'utf8'));
+  const now = Date.now();
+  const future = gen.items
+    .filter(it => new Date(it.publishAt.replace('Z', '+00:00')).getTime() > now)
+    .sort((a, b) => new Date(a.publishAt.replace('Z', '+00:00')) - new Date(b.publishAt.replace('Z', '+00:00')))[0];
+  if (future) {
+    const r2 = await fetch(`${base}/${future.slug}/`);
+    const xr = r2.headers.get('x-robots-tag') || '';
+    ok(`09 未到期 slug /${future.slug}/（404 + noindex + no-store）`,
+       r2.status === 404 && xr.includes('noindex') && (r2.headers.get('cache-control') || '').includes('no-store'),
+       `status ${r2.status}, x-robots-tag: ${xr || '(none)'}`);
+  }
 }
 
 const pass = results.filter(r => r.pass).length;

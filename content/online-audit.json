@@ -1,0 +1,78 @@
+{
+  "base": "https://www.cedarcabin.cloud",
+  "checkedAt": "2026-11-29T10:58:12.795Z",
+  "pass": 14,
+  "total": 14,
+  "results": [
+    {
+      "name": "01 sitemap 全量遍历 200",
+      "pass": true,
+      "detail": "116/116 OK"
+    },
+    {
+      "name": "02 线上 assets/styles.css 与本地逐字节一致",
+      "pass": true,
+      "detail": "19KB"
+    },
+    {
+      "name": "02 线上 assets/app.js 与本地逐字节一致",
+      "pass": true,
+      "detail": "3KB"
+    },
+    {
+      "name": "03 apex → www 一跳 301",
+      "pass": true,
+      "detail": "final https://www.cedarcabin.cloud/"
+    },
+    {
+      "name": "04 ads.txt omitted 分支",
+      "pass": true,
+      "detail": "status 404（未配置 ADSENSE_PUB_ID）"
+    },
+    {
+      "name": "06 未到期 slug 404 + noindex + no-store",
+      "pass": true,
+      "detail": "yoga-studio-name-generator → 404"
+    },
+    {
+      "name": "07 退役 slug 410",
+      "pass": true,
+      "detail": "404（线上无退役样本时 404 可接受）"
+    },
+    {
+      "name": "08 POST /api/generate 返回 5 行",
+      "pass": true,
+      "detail": "200, 5 行"
+    },
+    {
+      "name": "09 /",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "09 /ai-generators/",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "09 /about-us/",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "09 /robots.txt",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "09 /404-page-not-exist/（应为 404 + no-store）",
+      "pass": true,
+      "detail": "status 404"
+    },
+    {
+      "name": "09 未到期 slug /yoga-studio-name-generator/（404 + noindex + no-store）",
+      "pass": true,
+      "detail": "status 404, x-robots-tag: noindex, nofollow"
+    }
+  ]
+}
