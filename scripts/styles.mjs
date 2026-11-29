@@ -44,15 +44,45 @@ img{max-width:100%}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
 
 /* ---------- header：单行 pill menu ---------- */
-.site-header{position:sticky;top:0;z-index:50;background:hsla(${base.split(' ')[0]},${base.split(' ')[1]},${base.split(' ')[2]},.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
-.site-header .bar{max-width:var(--maxw);margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:20px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:${wMain};font-size:17px}
-.brand svg{display:block}
-.main-menu{display:flex;gap:6px;margin-left:auto;flex-wrap:nowrap}
-.main-menu a{padding:7px 14px;border-radius:999px;font-size:14px;color:var(--muted);border:1px solid transparent;white-space:nowrap}
-.main-menu a:hover{color:var(--ink)}
-.main-menu a.active{color:var(--accent);border-color:var(--accent);background:rgba(0,0,0,.14)}
-@media(max-width:var(--bp)){.main-menu{overflow-x:auto}}
+.site-header{position:sticky;top:0;z-index:50;background:hsla(${base.split(' ')[0]},${base.split(' ')[1]},${base.split(' ')[2]},.88);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--border);box-shadow:0 6px 24px rgba(0,0,0,.22)}
+.site-header .bar{max-width:var(--maxw);margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:${wMain};font-size:17px;letter-spacing:.01em}
+.brand svg{display:block;filter:drop-shadow(0 1px 4px rgba(0,0,0,.35))}
+.brand-word{background:linear-gradient(180deg,var(--ink),hsl(${base.split(' ')[0]} 18% 78%));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.main-menu{display:flex;gap:5px;margin-left:auto;flex-wrap:nowrap;align-items:center}
+.main-menu a{padding:7px 15px;border-radius:999px;font-size:14px;font-weight:500;color:var(--muted);border:1px solid transparent;white-space:nowrap;transition:color .15s ease,background-color .15s ease,border-color .15s ease}
+.main-menu a:hover{color:var(--ink);background:hsla(${base.split(' ')[0]},${base.split(' ')[1]},calc(${base.split(' ')[2]} + 8%),.7);text-decoration:none}
+.main-menu a.active{color:hsl(${accent});border-color:hsl(${accent} / .55);background:hsl(${accent} / .13)}
+@media(max-width:1040px){.main-menu{overflow-x:auto}}
+
+/* ---------- 首页 stats band ---------- */
+.stats-band{background:var(--surface);border-bottom:1px solid var(--border)}
+.stats-inner{max-width:var(--maxw);margin:0 auto;padding:58px 24px 54px;text-align:center}
+.stats-underline{width:64px;height:3px;border-radius:2px;background:hsl(${accent} / .75);margin:16px auto 0}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:38px}
+.stat-num{display:block;font-size:58px;font-weight:${wMain};line-height:1;letter-spacing:-.02em;color:hsl(${accent})}
+.stat-label{display:block;margin-top:12px;font-size:15px;color:var(--muted)}
+@media(max-width:800px){.stats-row{grid-template-columns:repeat(2,1fr);gap:30px 16px}.stat-num{font-size:42px}}
+
+/* ---------- 工具页 sidebar 布局 ---------- */
+.tool-layout{display:grid;grid-template-columns:minmax(0,1fr) 282px;gap:44px;align-items:start;margin-top:36px}
+.tool-layout .article{max-width:none;margin:0}
+.tool-aside{position:sticky;top:86px;display:grid;gap:18px}
+.aside-block{background:var(--surface);border:1px solid var(--border);border-radius:var(--card-r);padding:18px 20px}
+.aside-block h3{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:12px}
+.toc{list-style:none}
+.toc li{margin:8px 0}
+.toc a{color:var(--ink);font-size:14px;line-height:1.4;display:block}
+.toc a:hover{color:var(--accent);text-decoration:none}
+.facts{list-style:none}
+.facts li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:13.5px;margin:0 0 8px;padding-bottom:7px;border-bottom:1px dashed var(--border)}
+.facts li:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.facts span{color:var(--muted)}
+.facts b{font-weight:var(--w-main);color:var(--ink);text-align:right}
+.aside-links{list-style:none}
+.aside-links a{display:block;font-size:13.5px;color:var(--ink);padding:6px 0;line-height:1.45}
+.aside-links a:hover{color:var(--accent);text-decoration:none}
+@media(max-width:1040px){.tool-layout{grid-template-columns:1fr;gap:30px}.tool-aside{position:static;grid-auto-flow:row}}
 
 /* ---------- hero：split + 底部 40px 圆角 ---------- */
 .hero{position:relative;border-radius:0 0 40px 40px;overflow:hidden;border:1px solid var(--border);border-top:none}
@@ -223,14 +253,20 @@ img{max-width:100%}
 @media(max-width:900px){.legal-wrap{grid-template-columns:1fr;gap:28px;padding-top:36px}.legal-toc{position:static;display:none}}
 
 /* ---------- footer ---------- */
-.site-footer{margin-top:72px;border-top:1px solid var(--border);background:var(--surface)}
-.site-footer .cols{max-width:var(--maxw);margin:0 auto;padding:44px 24px;display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.site-footer{margin-top:80px;border-top:none;background:var(--surface)}
+.site-footer::before{content:'';display:block;height:2px;background:linear-gradient(90deg,transparent 4%,hsl(${accent} / .55) 50%,transparent 96%)}
+.site-footer .cols{max-width:var(--maxw);margin:0 auto;padding:46px 24px 34px;display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
 .site-footer h3{font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:14px}
 .site-footer ul{list-style:none}
 .site-footer li{margin-bottom:9px}
 .site-footer a{color:var(--ink);font-size:14px}
 .site-footer a:hover{color:var(--accent)}
-.site-footer .brand-note{font-size:13px;color:var(--muted)}
+.site-footer .brand-note{font-size:13px;color:var(--muted);line-height:1.7}
+.site-footer .brand-note svg{display:block;margin-bottom:10px;opacity:.9}
+.foot-bottom{max-width:var(--maxw);margin:0 auto;padding:18px 24px 26px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+.foot-bottom .fb-links a{color:var(--muted);font-size:13px;margin-left:16px}
+.foot-bottom .fb-links a:first-child{margin-left:0}
+.foot-bottom .fb-links a:hover{color:var(--accent)}
 @media(max-width:800px){.site-footer .cols{grid-template-columns:repeat(2,1fr)}}
 
 /* ---------- 404 ---------- */

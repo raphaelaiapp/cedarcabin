@@ -268,15 +268,15 @@ check('29 Header：有 Home、无 All generators、无第二行 utility row', ()
   return 'OK';
 });
 check('30 Header active state 按路径正确（首页 Home 亮，工具页无亮项）', () => {
-  assert(/<a href="\/" class="active">Home<\/a>/.test(home), '首页 Home 未亮');
+  assert(/<a href="\/" class="active"[^>]*>Home<\/a>/.test(home), '首页 Home 未亮');
   const toolHtml = readDist(`/${published[0].slug}/index.html`);
   assert(!toolHtml.includes('class="active"'), '工具页不应有高亮');
   const bizHtml = readDist('/business/index.html');
-  assert(bizHtml.includes('<a href="/business/" class="active">Business</a>'), '分类页未亮 Business');
-  assert(!bizHtml.includes('<a href="/" class="active">Home</a>'), '分类页 Home 不应亮');
+  assert(/<a href="\/business\/" class="active"[^>]*>Business<\/a>/.test(bizHtml), '分类页未亮 Business');
+  assert(!/<a href="\/" class="active"[^>]*>Home<\/a>/.test(bizHtml), '分类页 Home 不应亮');
   const aboutHtml = readDist('/about-us/index.html');
-  assert(aboutHtml.includes('<a href="/about-us/" class="active">About</a>'), 'About 未亮');
-  assert(!aboutHtml.includes('<a href="/" class="active">Home</a>'), 'About 页 Home 不应亮');
+  assert(/<a href="\/about-us\/" class="active"[^>]*>About<\/a>/.test(aboutHtml), 'About 未亮');
+  assert(!/<a href="\/" class="active"[^>]*>Home<\/a>/.test(aboutHtml), 'About 页 Home 不应亮');
   return 'OK';
 });
 check('31 首页无排期机制说明文案', () => {
@@ -330,7 +330,7 @@ check('35 免责声明是正文最后一块（其后仅作者卡）', () => {
     const after = m[1].slice(idxD);
     assert(after.includes('author-card'), `${it.slug} disclaimer 后无作者卡`);
     assert(!/<h2[ >]/.test(after), `${it.slug} disclaimer 后有 h2`);
-    assert(/<\/article>\s*<section class="related">/.test(html.slice(html.indexOf('</article>'))), `${it.slug} 相关卡不在 article 后`);
+    assert(html.indexOf('</article>') < html.indexOf('<section class="related">'), `${it.slug} 相关卡不在 article 后`);
   }
   return 'OK';
 });

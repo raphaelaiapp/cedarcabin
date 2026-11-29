@@ -1,9 +1,9 @@
 # Cedar Cabin — AUDIT.md
 
-- 构建时间: 2026-11-29T08:41:59.679Z
+- 构建时间: 2026-11-29T08:55:55.185Z
 - 模式: 当前排期
 - 已发布: 96 / 218
-- assetVersion: c3fa0c9e4856
+- assetVersion: a7a72daa346c
 - 结果: **51 / 51 PASS**
 
 | # | 检查项 | 结果 | 明细 |
@@ -17,7 +17,7 @@
 | 07 | 07 robots.txt 存在 | PASS | OK |
 | 08 | 08 404.html 存在且是合法页面 | PASS | OK |
 | 09 | 09 _headers / _redirects 存在 | PASS | OK |
-| 10 | 10 build-report.json 存在且记录 assetVersion | PASS | c3fa0c9e4856 |
+| 10 | 10 build-report.json 存在且记录 assetVersion | PASS | a7a72daa346c |
 | 11 | 11 每页恰好 1 个 h1 | PASS | 117 页均 1 个 |
 | 12 | 12 每页 title 非空 | PASS | OK |
 | 13 | 13 每页 description 非空 | PASS | OK |
@@ -25,7 +25,7 @@
 | 15 | 15 JSON-LD 全部可解析 | PASS | OK |
 | 16 | 16 页面引用的静态资源全部存在 | PASS | OK |
 | 17 | 17 正常页面无 X-Robots-Tag（HTML 与 _headers 均无） | PASS | OK |
-| 18 | 18 assetVersion 可由 dist CSS/JS 重算且一致 | PASS | c3fa0c9e4856 |
+| 18 | 18 assetVersion 可由 dist CSS/JS 重算且一致 | PASS | a7a72daa346c |
 | 19 | 19 ads.txt 按变量区分：未配置 pub id 则不生成 | PASS | omitted 分支确认 |
 | 20 | 20 middleware：未到期 slug → 404 + noindex + no-store | PASS | [object Promise] |
 | 21 | 21 middleware：退役 slug → 410 + noindex + no-store | PASS | [object Promise] |

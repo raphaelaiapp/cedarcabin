@@ -106,7 +106,7 @@ function writePage(path, html) {
 }
 
 // 首页
-writePage('/index.html', homePage({ published, avatars }, assetVersion, bannerFile));
+writePage('/index.html', homePage({ published, avatars, total: items.length }, assetVersion, bannerFile));
 
 // 分类页
 for (const cat of CATEGORIES) {

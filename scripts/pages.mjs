@@ -44,10 +44,10 @@ function header(activePath) {
     { href: '/about-us/', label: 'About', match: (p) => p === '/about-us/' },
   ];
   const links = items.map(it => {
-    const active = activePath && it.match(activePath) ? ' class="active"' : '';
-    return `<a href="${it.href}"${active}>${it.label}</a>`;
+    const isActive = activePath && it.match(activePath);
+    return `<a href="${it.href}"${isActive ? ' class="active" aria-current="page"' : ''}>${it.label}</a>`;
   }).join('');
-  return `<header class="site-header"><div class="bar"><a href="/" class="brand">${brandMark()} Cedar Cabin</a><nav class="main-menu" aria-label="Main">${links}</nav></div></header>`;
+  return `<header class="site-header"><div class="bar"><a href="/" class="brand">${brandMark()}<span class="brand-word">Cedar Cabin</span></a><nav class="main-menu" aria-label="Main">${links}</nav></div></header>`;
 }
 
 function footer() {
@@ -55,11 +55,16 @@ function footer() {
   const pol = [['/privacy-policy/', 'Privacy Policy'], ['/terms-of-service/', 'Terms of Service'], ['/cookie-policy/', 'Cookie Policy'], ['/disclaimer/', 'Disclaimer'], ['/dmca/', 'DMCA'], ['/accessibility/', 'Accessibility'], ['/faq/', 'FAQ']]
     .map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join('');
   const eds = EDITORS.map(e => `<li><a href="/author/${e.slug}/">${e.name}</a></li>`).join('');
+  const year = new Date().getUTCFullYear();
   return `<footer class="site-footer"><div class="cols">
     <div><h3>Explore</h3><ul>${catLinks}<li><a href="/ai-generators/">The generator directory</a></li></ul></div>
     <div><h3>Policies</h3><ul>${pol}</ul></div>
     <div><h3>Editors</h3><ul>${eds}</ul></div>
-    <div><h3>Cedar Cabin</h3><p class="brand-note">A small collection of name generators in four categories. Names are generated fresh and free; the site keeps no accounts. ${DOMAIN.replace('https://', '')}</p></div>
+    <div><h3>Cedar Cabin</h3><p class="brand-note">${brandMark(22)}<br>A small collection of name generators in four categories. Names are generated fresh and free; the site keeps no accounts. ${DOMAIN.replace('https://', '')}</p></div>
+  </div>
+  <div class="foot-bottom">
+    <span>© ${year} Cedar Cabin · Free name generators, no account needed</span>
+    <span class="fb-links"><a href="/about-us/">About</a><a href="/contact-us/">Contact</a><a href="/faq/">FAQ</a></span>
   </div></footer>`;
 }
 
@@ -92,7 +97,7 @@ ${footer()}
 
 // ---------- 首页 ----------
 export function homePage(data, assetVersion, bannerFile) {
-  const { published, categories } = data;
+  const { published, categories, total } = data;
   const heroSamples = published.slice(0, 4).map((it, i) => {
     const name = sampleNames(it, 1, 'hero')[0];
     return `<a class="hero-card" href="/${it.slug}/"><span class="hc-name"><span class="emoji-icon">${emojiFor(it, i)}</span> ${escapeHtml(name)}</span><span class="hc-cat">${it.category}</span></a>`;
@@ -134,6 +139,19 @@ export function homePage(data, assetVersion, bannerFile) {
       <div class="hero-cards" aria-label="Sample name cards">${heroSamples}</div>
     </div>
   </div>
+  <section class="stats-band" aria-label="Cedar Cabin at a glance">
+    <div class="stats-inner">
+      <span class="section-tag">Cedar Cabin at a glance</span>
+      <h2>The site in four numbers</h2>
+      <div class="stats-underline"></div>
+      <div class="stats-row">
+        <div class="stat"><span class="stat-num">${total}+</span><span class="stat-label">Name generators</span></div>
+        <div class="stat"><span class="stat-num">${total * 4}</span><span class="stat-label">Style combinations</span></div>
+        <div class="stat"><span class="stat-num">5</span><span class="stat-label">Names per click</span></div>
+        <div class="stat"><span class="stat-num">0</span><span class="stat-label">Accounts required</span></div>
+      </div>
+    </div>
+  </section>
   <section class="section" id="name-types">
     <span class="section-tag">The four categories</span>
     <h2>Name types we keep stocked</h2>
@@ -252,6 +270,30 @@ export function toolPage(item, publishedAll, data, assetVersion) {
     </form>
   </div>`;
   const av = data.avatars[editor.slug] || '';
+  const h2Ids = ['how', 'styles', 'sample', 'compare', 'closing'];
+  const h2Titles = articleH2s(item);
+  const toc = h2Titles.map((t, i) => `<li><a href="#${h2Ids[i]}">${escapeHtml(t)}</a></li>`).join('');
+  const moreInCat = publishedAll.filter(p => p.category === item.category && p.slug !== item.slug)
+    .sort((a, b) => a.title.localeCompare(b.title)).slice(0, 5);
+  const toolAside = `<aside class="tool-aside" aria-label="Page sidebar">
+    <div class="aside-block">
+      <h3>On this page</h3>
+      <ul class="toc">${toc}</ul>
+    </div>
+    <div class="aside-block">
+      <h3>Quick facts</h3>
+      <ul class="facts">
+        <li><span>Category</span><a href="/${CAT_SLUGS[item.category]}/">${item.category}</a></li>
+        <li><span>Styles</span><b>4</b></li>
+        <li><span>Output</span><b>5 plain-text names</b></li>
+        <li><span>Cost</span><b>Free, no account</b></li>
+      </ul>
+    </div>
+    <div class="aside-block">
+      <h3>More in ${item.category}</h3>
+      <ul class="aside-links">${moreInCat.map(m => `<li><a href="/${m.slug}/"><span class="emoji-icon">${emojiFor(m)}</span>${escapeHtml(m.title)}</a></li>`).join('')}</ul>
+    </div>
+  </aside>`;
   const authorCard = `<div class="author-card"><img src="/avatars/${av}" alt="Portrait of ${editor.name}" width="56" height="56"><div><span class="ac-name">${editor.name}</span><span class="ac-role">Editor · 2 categories</span><p>Reviewed by ${editor.name.split(' ')[0]}, who looks after the ${editor.categories[0]} and ${editor.categories[1]} categories. <a href="/author/${editor.slug}/">Author page</a></p></div></div>`;
   const relatedHtml = `<section class="related"><h2>Related generators</h2><div class="related-grid">${related.map(r =>
     `<a class="post-card" href="/${r.slug}/"><span class="pc-cat">${r.category}</span><h3>${escapeHtml(r.title)}</h3><p>${escapeHtml(cardDescription(r, publishedAll))}</p></a>`).join('')}</div></section>`;
@@ -261,10 +303,13 @@ export function toolPage(item, publishedAll, data, assetVersion) {
     <h1><span class="emoji-icon">${emojiFor(item)}</span> ${escapeHtml(item.title)}</h1>
   </div>
   ${toolBox}
-  <article class="article">
-    ${articleHtml}
-    ${authorCard}
-  </article>
+  <div class="tool-layout">
+    <article class="article">
+      ${articleHtml}
+      ${authorCard}
+    </article>
+    ${toolAside}
+  </div>
   ${relatedHtml}
 </main>`;
   const jsonLd = JSON.stringify([
