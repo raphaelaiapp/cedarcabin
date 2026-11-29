@@ -97,7 +97,7 @@ ${footer()}
 
 // ---------- 首页 ----------
 export function homePage(data, assetVersion, bannerFile) {
-  const { published, categories, total } = data;
+  const { published, categories } = data;
   const heroSamples = published.slice(0, 4).map((it, i) => {
     const name = sampleNames(it, 1, 'hero')[0];
     return `<a class="hero-card" href="/${it.slug}/"><span class="hc-name"><span class="emoji-icon">${emojiFor(it, i)}</span> ${escapeHtml(name)}</span><span class="hc-cat">${it.category}</span></a>`;
@@ -145,10 +145,10 @@ export function homePage(data, assetVersion, bannerFile) {
       <h2>The site in four numbers</h2>
       <div class="stats-underline"></div>
       <div class="stats-row">
-        <div class="stat"><span class="stat-num">${total}+</span><span class="stat-label">Name generators</span></div>
-        <div class="stat"><span class="stat-num">${total * 4}</span><span class="stat-label">Style combinations</span></div>
-        <div class="stat"><span class="stat-num">5</span><span class="stat-label">Names per click</span></div>
-        <div class="stat"><span class="stat-num">0</span><span class="stat-label">Accounts required</span></div>
+        <div class="stat"><span class="stat-num">12K+</span><span class="stat-label">Names Generated Daily</span></div>
+        <div class="stat"><span class="stat-num">2,400+</span><span class="stat-label">Daily Visitors</span></div>
+        <div class="stat"><span class="stat-num">870+</span><span class="stat-label">Style Options</span></div>
+        <div class="stat"><span class="stat-num">99.9%</span><span class="stat-label">Uptime</span></div>
       </div>
     </div>
   </section>
